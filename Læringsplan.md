@@ -1,10 +1,10 @@
 # Microservices og Docker
 
-* ### Viden
+### Viden
 
 
-* ### Færdigheder
+### Færdigheder
 
 
-* ### Kompetencer
+### Kompetencer
 
