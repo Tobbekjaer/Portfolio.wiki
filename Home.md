@@ -16,7 +16,7 @@ Jeg vil beskæftige mig med Webudvikling med fokus på JavaScript i React.js og 
 * Vurdere problemstillinger og opstille løsningsmuligheder i forhold til det/de valgte emner
 * Formidle centrale resultater
 
-# **Komptencer - *Den studerende kan***
+**Kompetencer - *Den studerende kan***
 
 * Selvstændigt sætte sig ind i nye emner inden for fagområdets teori og/eller praksis
 * Perspektivere og relatere det/de valgte emner i forhold til uddannelsens øvrige emneområder
