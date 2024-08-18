@@ -11,12 +11,22 @@
 
 **Læringsplan for Webudvikling🧑‍💻** 
 
-* 
-* 
-*
+* [Læringscirkel 1 (Uge 34-35): Grundlæggende JavaScript](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Webudvikling#l%C3%A6ringscirkel-1-uge-34-35-grundl%C3%A6ggende-javascript)
+* [Læringscirkel 2 (Uge 36-37): Introduktion til React](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Webudvikling#l%C3%A6ringscirkel-2-uge-36-37-introduktion-til-react)
+* [Læringscirkel 3 (Uge 38-39): Avanceret React](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Webudvikling#l%C3%A6ringscirkel-3-uge-38-39-avanceret-react)
+* [Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Webudvikling#l%C3%A6ringscirkel-4-uge-40-41-integration-med-eksterne-services)
 
 **Læringsplan for Microservices og Docker🐳** 
 
-* 
-* 
-* 
+* [Læringscirkel 1 (Uge 34-35): Introduktion til Docker](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-1-uge-34-35-introduktion-til-docker)
+* [Læringscirkel 2 (Uge 36-37): Grundlæggende Microservices i C#](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-2-uge-36-37-grundl%C3%A6ggende-microservices-i-c)
+* [Læringscirkel 3 (Uge 38-39): Docker Compose og Servicekommunikation med C#](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-3-uge-38-39-docker-compose-og-servicekommunikation-med-c)
+* [Læringscirkel 4 (Uge 40-41): Avanceret Microservices og Skalering i C#](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-4-uge-40-41-avanceret-microservices-og-skalering-i-c)
+
+**Integration af Frontend (React) og Backend (C# Microservices)**
+
+* [Integration af Frontend (React) og Backend (C# Microservices) (Uge 42-43)](https://github.com/Tobbekjaer/Portfolio/wiki/Integration-af-Frontend-(React)-og-Backend-(C%23-Microservices)#integration-af-frontend-react-og-backend-c-microservices-uge-42-43)
+
+**Afsluttende Projekt** 
+
+* [Afsluttende Projekt (Uge 44-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-44-48)
