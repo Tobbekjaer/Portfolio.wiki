@@ -1,7 +1,67 @@
-## 1. måned
+# Læringsplan for JavaScript og React
 
+## Læringscirkel 1 (Uge 34-35): Grundlæggende JavaScript
 
-## 2. måned
+### Mål
+- **Viden:** Opnå grundlæggende forståelse af JavaScript som programmeringssprog, dets syntax og anvendelse i webudvikling.
+- **Færdigheder:** Udvikle små scripts, der kan interagere med HTML og manipulere DOM'en.
+- **Kompetencer:** Forstå og implementere grundlæggende programmeringskoncepter som variabler, loops, funktioner og events i JavaScript.
 
+### Læringsaktiviteter
+- **Litteratursøgning:** Læs "Eloquent JavaScript" (kapitel 1-4) for at opnå en dyb forståelse af sprogets grundlæggende koncept.
+- **Online kursus:** Følg et kursus som "JavaScript Basics" fra Codecademy eller freeCodeCamp.
+- **Eksperimenter:** Implementer en dynamisk webside, der har en interaktiv funktion, som f.eks. en simpel regnemaskine eller en farvevælger.
 
-## 3. måned
+### Eksempel på eksperiment
+- **DOM-manipulation:** Lav en interaktiv webside, hvor brugeren kan ændre farverne på siden ved hjælp af farvevælger-input. Inkluder en funktion, der ændrer baggrundsfarven dynamisk, baseret på brugerens input.
+
+---
+
+## Læringscirkel 2 (Uge 36-37): Introduktion til React
+
+### Mål
+- **Viden:** Forstå de grundlæggende principper bag React, inklusiv komponentbaseret arkitektur og JSX.
+- **Færdigheder:** Udvikle simple React-komponenter, der kan genbruges i en webapplikation.
+- **Kompetencer:** Oprette en enkel, interaktiv applikation, der illustrerer Reacts måde at håndtere brugergrænsefladen på.
+
+### Læringsaktiviteter
+- **Litteratursøgning:** Læs "React Official Documentation" (Introduktion og Hovedkoncepter).
+- **Online kursus:** Følg et introduktionskursus i React, f.eks. "React for Beginners" fra Scrimba eller "React - The Complete Guide" fra Udemy.
+- **Eksperimenter:** Byg en to-do liste applikation i React, hvor brugeren kan tilføje, slette og markere opgaver som færdige.
+
+### Eksempel på eksperiment
+- **To-do liste:** Byg en to-do liste applikation, hvor brugerens opgaver bliver gemt i browserens Local Storage, så de forbliver tilgængelige ved genindlæsning af siden.
+
+---
+
+## Læringscirkel 3 (Uge 38-39): Avanceret React
+
+### Mål
+- **Viden:** Udforske React state management, hooks, og hvordan man håndterer komplekse komponenthierarkier.
+- **Færdigheder:** Udvikle avancerede funktioner i en React-applikation, såsom datahåndtering, formularer og routing.
+- **Kompetencer:** Udvide en eksisterende applikation til at håndtere komplekse interaktioner og dataflyd.
+
+### Læringsaktiviteter
+- **Litteratursøgning:** Dyk ned i avancerede emner i React-dokumentationen, såsom "Hooks" og "State Management".
+- **Online kursus:** Følg et kursus om React Hooks og Redux, f.eks. fra Egghead.io eller Udemy.
+- **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
+
+### Eksempel på eksperiment
+- **Autentifikation:** Byg en simpel brugerregistrerings- og loginfunktion ved hjælp af React Hooks og Redux for at håndtere state management.
+
+---
+
+## Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services
+
+### Mål
+- **Viden:** Lære hvordan man integrerer React-applikationer med eksterne API'er.
+- **Færdigheder:** Implementere API-kald i React og håndtere asynkron datahåndtering.
+- **Kompetencer:** Oprette en fuldt fungerende React-applikation, der interagerer med en ekstern backend-service.
+
+### Læringsaktiviteter
+- **Litteratursøgning:** Læs om integration af API'er i React, herunder brugen af Axios og Fetch.
+- **Online kursus:** Følg en lektion om asynkron datahåndtering i React, f.eks. via freeCodeCamp eller Udemy.
+- **Eksperimenter:** Implementer en applikation, der henter data fra en offentlig API (f.eks. en vejr-app, der viser vejrinformationer for brugerens placering).
+
+### Eksempel på eksperiment
+- **Vejr-applikation:** Byg en simpel vejr-applikation i React, der henter data fra OpenWeatherMap API og viser vejret for en given by.
