@@ -31,3 +31,8 @@
 **Afsluttende Projekt** 
 
 * [Afsluttende Projekt (Uge 44-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-44-48)
+
+**Litteraturliste**
+
+* [Litteratur for Webudvikling med JavaScript og React](https://github.com/Tobbekjaer/Portfolio/wiki/Litteraturliste#litteratur-for-webudvikling-med-javascript-og-react)
+* [Litteratur for Microservices og Docker](https://github.com/Tobbekjaer/Portfolio/wiki/Litteraturliste#litteratur-for-microservices-og-docker)
