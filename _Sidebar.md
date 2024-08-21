@@ -2,7 +2,7 @@
 
 * [Forside](https://github.com/Tobbekjaer/Portfolio/wiki)
 
-**Overblik over emner**
+**Valgte emner og langsigtede læringsmål**
 
 * [Læringsplanens opbygning🧱](https://github.com/Tobbekjaer/Portfolio/wiki/Overblik-over-emner#l%C3%A6ringsplanens-opbygning)
 * [Webudvikling🧑‍💻](https://github.com/Tobbekjaer/Portfolio/wiki/Overblik-over-emner#webudvikling)
