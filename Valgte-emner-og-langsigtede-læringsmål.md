@@ -58,6 +58,6 @@ Demonstrer evnen til at bygge en skalerbar og robust backend-løsning, der best�
 - **Realistic:** Anvend dokumenterede metoder og best practices for at sikre, at alle services fungerer korrekt og kan skaleres.
 - **Timely:** Have en fuldt skalerbar og funktionel Microservices-applikation klar til præsentation ved semesterets afslutning.
 
-## Refleksion over Sammenhængen mellem Kort- og Langsigtede Mål
+## Refleksion over sammenhængen mellem kort- og langsigtede mål
 
 De kortsigtede mål for hver læringscirkel understøtter de langsigtede mål ved at bygge fundamentet for viden, færdigheder og kompetencer. Hvert delmål fungerer som en byggesten, der gradvist fører til opnåelsen af de langsigtede mål. Jeg vil forsøge løbende at evaluere og justere læringsmålene baseret på feedback og erfaringer fra både individuelle og gruppeaktiviteter for at sikre, at de forbliver i tråd med de langsigtede mål og generelle læringsmål.
