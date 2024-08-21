@@ -1,6 +1,8 @@
 ## Velkommen til 4. semester på Datamatikerstudiet ved UCL!
 
-Jeg vil beskæftige mig med Webudvikling med fokus på JavaScript i React samt Microservices og Docker.
+> af Tobias Hougs Kjær
+
+Jeg vil beskæftige mig med Webudvikling med fokus på JavaScript og React samt Microservices og Docker.
 
 ### Generelle læringsmål for 4. semester
 
