@@ -40,7 +40,7 @@ Være i stand til at designe, implementere og optimere en komplet frontend-appli
 - **Realistic:** Projekterne skal bygges med en realistisk tidsplan, hvor hvert projekt tager højst fire uger.
 - **Timely:** Have en fuldt funktionel React-applikation færdig inden semesterets afslutning.
 
-### Microservices og Docker (Backend Udvikling med C#)
+### Microservices og Docker
 
 **Viden:**  
 Forstå og mestre konceptet med Microservices arkitektur og dens fordele i forhold til monolitiske applikationer, samt hvordan Docker kan anvendes til at containerize og skalere applikationer.
