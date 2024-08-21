@@ -6,8 +6,8 @@
 
 * [Læringsplanens opbygning🧱](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#l%C3%A6ringsplanens-opbygning)
 * [Beskrivelse af specialiseringsemner](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#beskrivelse-af-specialiseringsemner)
-* [Webudvikling🧑‍💻](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#webudvikling)
-* [Microservices og Docker🐳](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#microservices-og-docker)
+* [Langsigtede læringsmål for Webudvikling🧑‍💻](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#javascript-og-react)
+* [Langsigtede læringsmål for Microservices og Docker🐳](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#microservices-og-docker)
 
 
 **Læringsplan for Webudvikling🧑‍💻** 
