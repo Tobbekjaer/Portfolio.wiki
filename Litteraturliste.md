@@ -8,6 +8,9 @@
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 * [JavaScript For Cats](http://jsforcats.com/)
 
+#### **Documentation**
+* [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
 ## Litteratur for Microservices og Docker
 
 
