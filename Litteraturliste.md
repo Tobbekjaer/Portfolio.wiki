@@ -6,7 +6,7 @@
 
 #### **Articles**
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
-*[JavaScript For Cats](http://jsforcats.com/)
+* [JavaScript For Cats](http://jsforcats.com/)
 
 ## Litteratur for Microservices og Docker
 
