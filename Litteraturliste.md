@@ -12,7 +12,7 @@
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 #### **Projects**
-* **[Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/)**: An amazing passenger counter app build with HTML, CSS and JavaScript!
+* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): An amazing passenger counter app build with HTML, CSS and JavaScript!
 
 
 ## Litteratur for Microservices og Docker
