@@ -10,7 +10,8 @@
 ### Læringsaktiviteter
 - **Litteratursøgning:** Læs "Eloquent JavaScript" (kapitel 1-4) for at opnå en dyb forståelse af sprogets grundlæggende koncept.
 - **Online kursus:** Følg et kursus som "JavaScript Basics" fra Codecademy eller freeCodeCamp.
-- **Eksperimenter:** Implementer en dynamisk webside, der har en interaktiv funktion, som f.eks. en simpel regnemaskine eller en farvevælger.
+- **Projekter:**
+* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): An amazing passenger counter app build with HTML, CSS and JavaScript!
 
 ### Eksempel på eksperiment
 - **DOM-manipulation:** Lav en interaktiv webside, hvor brugeren kan ændre farverne på siden ved hjælp af farvevælger-input. Inkluder en funktion, der ændrer baggrundsfarven dynamisk, baseret på brugerens input.
