@@ -8,8 +8,9 @@
 - **Kompetencer:** Forstå og implementere grundlæggende programmeringskoncepter som variabler, loops, funktioner og events i JavaScript.
 
 ### Læringsaktiviteter
-- **Litteratursøgning:** Læs "Eloquent JavaScript" (kapitel 1-4) for at opnå en dyb forståelse af sprogets grundlæggende koncept.
-- **Online kursus:** Følg et kursus som "JavaScript Basics" fra Codecademy eller freeCodeCamp.
+- **Litteratursøgning:** Grundlæggende forståelse for HTML og CSS. Læs "Eloquent JavaScript" (kapitel 1-4) for at opnå en dyb forståelse af sprogets grundlæggende koncept.
+- **Online kursus:** Følg et kurset "JavaScript Programmering" fra freeCodeCamp.
+
 **Projekter:**
 * [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/)
 
