@@ -14,6 +14,7 @@
 #### **Projects**
 * [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): An amazing passenger counter app build with HTML, CSS and JavaScript!
 * [Black Jack Game](https://tobys-black-jack-games.netlify.app/): A fun Black Jack Game build with HTML, CSS and JavaScript!
+* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension): A very useful tool for tracking leads and saving current browser tabs!
 
 
 ## Litteratur for Microservices og Docker
