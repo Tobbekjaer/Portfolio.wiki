@@ -14,6 +14,7 @@
 **Projekter:**
 * [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/)
 * [Black Jack Game](https://tobys-black-jack-games.netlify.app/)
+* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension)
 
 ### Eksempel på eksperiment
 - **DOM-manipulation:** Lav en interaktiv webside, hvor brugeren kan ændre farverne på siden ved hjælp af farvevælger-input. Inkluder en funktion, der ændrer baggrundsfarven dynamisk, baseret på brugerens input.
