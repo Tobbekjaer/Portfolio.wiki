@@ -11,11 +11,12 @@
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Læs "Docker for Beginners" og den officielle Docker-dokumentation.
-- **Online kursus:** Tag "Docker Essentials" fra platforms som Udemy eller Coursera.
-- **Eksperimenter:** Opret en simpel C#-konsolapplikation og kør den i en Docker-container.
+- **Online kursus:** Tag "Docker Crash Course" og "Docker Tutorial" på YouTube.
+- **Eksperimenter:** Opret en simpel C#-konsolapplikation og kør den i en Docker-container og opret en webapp, hvor flere containere skal administreres samtidig.
 
-### Eksempel på eksperiment
+### Projekter
 - **Docker-applikation:** Lav en simpel C#-konsolapplikation, der returnerer en besked som "Hello World", og containeriser den med Docker.
+- **[My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app):** En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret.  
 
 ---
 
