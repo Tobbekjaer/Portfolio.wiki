@@ -4,6 +4,9 @@
 * [HTML Essential Training](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fhtml-essential-training-4%3Ftrk%3Dshare_ent_url%26shareId%3DqaJ3lALNRue%252FV4o09v%252Fp8w%253D%253D)
 * [CSS For Programmers](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fcss-for-programmers%3Ftrk%3Dshare_ent_url%26shareId%3DstNhKsbmSN6Rj3hc4EIUSA%253D%253D)
 
+#### **Scrimba Kursus**
+
+
 #### **Articles**
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 * [JavaScript For Cats](http://jsforcats.com/)
@@ -19,4 +22,15 @@
 
 ## Litteratur for Microservices og Docker
 
+#### **YouTube Kurser**
+* [Docker Crash Course](https://www.youtube.com/watch?v=pg19Z8LL06w&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=2&t=132s&pp=gAQBiAQB)
+* [Docker Tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=1&t=7131s&pp=gAQBiAQB)
 
+#### **Articles**
+[What is Docker? A Revolutionary Change in Cloud Computing](https://logz.io/blog/what-is-docker/)
+* [What is Docker Cloud?](https://www.geeksforgeeks.org/what-is-docker-cloud/)
+
+#### **Documentation**
+
+#### **Projects**
+* [My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app): En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret. 
