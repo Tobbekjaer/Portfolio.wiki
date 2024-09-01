@@ -31,6 +31,7 @@
 * [What is Docker Cloud?](https://www.geeksforgeeks.org/what-is-docker-cloud/)
 
 #### **Documentation**
+* [Docker Introduction](https://docker-curriculum.com/#introduction)
 
 #### **Projects**
 * [My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app): En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret. 
