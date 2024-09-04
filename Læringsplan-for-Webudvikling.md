@@ -9,7 +9,7 @@
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Grundlæggende forståelse for HTML og CSS. Læs "Eloquent JavaScript" (kapitel 1-4) for at opnå en dyb forståelse af sprogets grundlæggende koncept.
-- **Online kursus:** Følg et kurset "JavaScript Programmering" fra freeCodeCamp.
+- **Online kursus:** Følg et kurset "JavaScript Programmering" fra freeCodeCamp samt LinkedIn Learning Kurser.
 
 ### Projekter
 * [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/)
@@ -30,8 +30,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Læs "React Official Documentation" (Introduktion og Hovedkoncepter).
-- **Online kursus:** Følg et introduktionskursus i React, f.eks. "React for Beginners" fra Scrimba eller "React - The Complete Guide" fra Udemy.
-- **Eksperimenter:** Byg en to-do liste applikation i React, hvor brugeren kan tilføje, slette og markere opgaver som færdige.
+- **Online kursus:** Følg et introduktionskursus i React, "Learn React" fra Scrimba samt LinkedIn Learning Kurser og YouTube andet materiale.
 
 ### Projekter
 - **To-do liste:** Byg en to-do liste applikation, hvor brugerens opgaver bliver gemt i browserens Local Storage, så de forbliver tilgængelige ved genindlæsning af siden.
