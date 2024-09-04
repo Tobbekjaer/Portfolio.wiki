@@ -33,7 +33,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 - **Online kursus:** Følg et introduktionskursus i React, f.eks. "React for Beginners" fra Scrimba eller "React - The Complete Guide" fra Udemy.
 - **Eksperimenter:** Byg en to-do liste applikation i React, hvor brugeren kan tilføje, slette og markere opgaver som færdige.
 
-### Eksempel på eksperiment
+### Projekter
 - **To-do liste:** Byg en to-do liste applikation, hvor brugerens opgaver bliver gemt i browserens Local Storage, så de forbliver tilgængelige ved genindlæsning af siden.
 
 ---
@@ -50,7 +50,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 - **Online kursus:** Følg et kursus om React Hooks og Redux, f.eks. fra Egghead.io eller Udemy.
 - **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
 
-### Eksempel på eksperiment
+### Projekter
 - **Autentifikation:** Byg en simpel brugerregistrerings- og loginfunktion ved hjælp af React Hooks og Redux for at håndtere state management.
 
 ---
@@ -67,5 +67,5 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 - **Online kursus:** Følg en lektion om asynkron datahåndtering i React, f.eks. via freeCodeCamp eller Udemy.
 - **Eksperimenter:** Implementer en applikation, der henter data fra en offentlig API (f.eks. en vejr-app, der viser vejrinformationer for brugerens placering).
 
-### Eksempel på eksperiment
+### Projekter
 - **Vejr-applikation:** Byg en simpel vejr-applikation i React, der henter data fra OpenWeatherMap API og viser vejret for en given by.
