@@ -25,12 +25,10 @@
 
 #### **YouTube kurser**
 * [Learn React with this one project](https://youtu.be/Rh3tobg7hEo?si=NJAkcZ5TaEnjh1mj)
+* [Forklaring af React koncepter](https://www.youtube.com/playlist?list=PLZlA0Gpn_vH_NT5zPVp18nGe_W9LqBDQK)
 
 #### **Scrimba Kursus**
 * [Learn React Full Course](https://v2.scrimba.com/learn-react-c0e)
-
-#### **Articles**
-
 
 #### **Documentation**
 * [React.dev Official Documentation](https://react.dev/learn)
