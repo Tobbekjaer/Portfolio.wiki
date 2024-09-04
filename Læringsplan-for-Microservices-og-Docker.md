@@ -35,7 +35,7 @@ Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg h
 - **Online kursus:** Følg et introduktionskursus i microservices med C#, f.eks. "Microservices with ASP.NET Core" fra Udemy.
 - **Eksperimenter:** Implementer en CRUD microservice med C# og ASP.NET Core Web API.
 
-### Eksempel på eksperiment
+### Projekter
 - **CRUD microservice:** Byg en simpel REST API ved hjælp af ASP.NET Core, der understøtter Create, Read, Update og Delete operationer, f.eks. en service til at håndtere produktdata.
 
 ---
@@ -52,7 +52,7 @@ Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg h
 - **Online kursus:** Følg et kursus om Docker Compose og microservices med C#, f.eks. fra Pluralsight eller Udemy.
 - **Eksperimenter:** Byg en applikation med to C#-baserede microservices (f.eks. en frontend og en backend), der kommunikerer via REST API'er, og orkestrer dem med Docker Compose.
 
-### Eksempel på eksperiment
+### Projekter
 - **Orkestrering af microservices:** Byg to microservices i C#: en til brugerhåndtering og en til produktkatalog, og orkestrer dem med Docker Compose.
 
 ---
@@ -69,5 +69,5 @@ Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg h
 - **Online kursus:** Følg et kursus om avancerede microservices emner med C#, f.eks. "Advanced Microservices with ASP.NET Core" fra Udemy.
 - **Eksperimenter:** Implementer en load balancer mellem to C# microservices og brug Docker til at skalere dem.
 
-### Eksempel på eksperiment
+### Projekter
 - **Skalering:** Byg en C# microservice, der håndterer brugerdata, og skalér den ved at køre flere instanser med Docker Compose og load balancing.
