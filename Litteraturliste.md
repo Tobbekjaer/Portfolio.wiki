@@ -28,6 +28,7 @@
 * [Forklaring af React koncepter](https://www.youtube.com/playlist?list=PLZlA0Gpn_vH_NT5zPVp18nGe_W9LqBDQK)
 
 #### **Scrimba Kursus**
+* [Modern JavaScript with newest ES6+ features](https://v2.scrimba.com/introduction-to-es6-c0t)
 * [Learn React Full Course](https://v2.scrimba.com/learn-react-c0e)
 
 #### **Documentation**
