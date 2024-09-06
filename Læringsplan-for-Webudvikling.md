@@ -32,7 +32,9 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 - **Litteratursøgning:** Læs "React Official Documentation" (Introduktion og Hovedkoncepter).
 - **Online kursus:** Følg et introduktionskursus i React, "Learn React" fra Scrimba samt LinkedIn Learning Kurser og YouTube andet materiale.
 
-### Projekter
+### Projekter 
+> *[React Projects Repository](https://github.com/Tobbekjaer/React-Projects)*
+- **[Static React App](https://static-react-app-project1.netlify.app/)**: A Static React App for at lære JSX, Custom Components og Styling.
 - **To-do liste:** Byg en to-do liste applikation, hvor brugerens opgaver bliver gemt i browserens Local Storage, så de forbliver tilgængelige ved genindlæsning af siden.
 
 ---
