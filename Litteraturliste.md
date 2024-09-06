@@ -35,6 +35,7 @@
 * [React.dev Official Documentation](https://react.dev/learn)
 
 #### **Projects**
+* [Static React App](https://static-react-app-project1.netlify.app/): A Static React App to get familiar with JSX, Custom Components and Styling.
 
 ---
 ### Læringscirkel 3 (Uge 38-39): Avanceret React
