@@ -12,9 +12,9 @@
 - **Online kursus:** Følg et kurset "JavaScript Programmering" fra freeCodeCamp samt LinkedIn Learning Kurser.
 
 ### Projekter
-* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/)
-* [Black Jack Game](https://tobys-black-jack-games.netlify.app/)
-* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension)
+* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): En passager tælle app bygget med HTML, CSS og JavaScript!
+* [Black Jack Game](https://tobys-black-jack-games.netlify.app/): Et sjovt Black Jack spil bygget med HTML, CSS og JavaScript!
+* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension): Et brugbart værktøj til at gemme vigtige faner og browservinder. Bygget med HTML, CSS, JavaScript og LocalStorage.
 
 ### Evaluering af Læringscirkel 1: Grundlæggende JavaScript
 I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som syntax, loops, funktioner osv. Projekter som Passenger Counter App og Black Jack Game har virkelig hjulpet mig med at forstå, hvordan man manipulerer DOM’en og interagerer med HTML. Jeg føler mig nu klar til at tage fat på mere avancerede emner i JavaScript og React, som bygger videre på de langsigtede mål.
