@@ -15,8 +15,8 @@
 - **Eksperimenter:** Opret en simpel C#-konsolapplikation og kør den i en Docker-container og opret en webapp, hvor flere containere skal administreres samtidig.
 
 ### Projekter
-- **Docker-applikation:** Med Docker containeriserede jeg en simpel C#-konsolapplikation, der returnererer "Hello, Docker World!".
-- **[My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app):** En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret.  
+- Docker-applikation: Med Docker containeriserede jeg en simpel C#-konsolapplikation, der returnererer "Hello, Docker World!".
+- [My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app): En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret.  
 
 ### Evaluering af Læringscirkel 1: Introduktion til Docker
 Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg har lavet nogle simple projekter, hvor jeg har kørt C#- og JS-applikationer i Docker-containere. Det var fedt at se, hvordan man kan orkestrere flere containere sammen med Docker Compose. Denne læringscirkel har givet mig et godt udgangspunkt for at arbejde videre med Microservices og Docker i mere komplekse scenarier.
