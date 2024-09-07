@@ -12,7 +12,7 @@
 - **Online kursus:** Følg et kurset "JavaScript Programmering" fra freeCodeCamp samt LinkedIn Learning Kurser.
 
 ### Projekter
-* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): En passager tælle app bygget med HTML, CSS og JavaScript!
+* [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): En app til at tælle, hvor mange passagerer, der stiger på toget om morgenen bygget med HTML, CSS og JavaScript!
 * [Black Jack Game](https://tobys-black-jack-games.netlify.app/): Et sjovt Black Jack spil bygget med HTML, CSS og JavaScript!
 * [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension): Et brugbart værktøj til at gemme vigtige faner og browservinder. Bygget med HTML, CSS, JavaScript og LocalStorage.
 
