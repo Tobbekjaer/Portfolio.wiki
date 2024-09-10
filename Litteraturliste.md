@@ -84,7 +84,7 @@
 * [Docker Tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=1&t=7131s&pp=gAQBiAQB)
 
 #### **Articles**
-[What is Docker? A Revolutionary Change in Cloud Computing](https://logz.io/blog/what-is-docker/)
+* [What is Docker? A Revolutionary Change in Cloud Computing](https://logz.io/blog/what-is-docker/)
 * [What is Docker Cloud?](https://www.geeksforgeeks.org/what-is-docker-cloud/)
 
 #### **Documentation**
