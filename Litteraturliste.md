@@ -77,6 +77,8 @@
 
 ## Litteratur for Microservices og Docker
 
+### Læringscirkel 1 (Uge 34-35): Introduktion til Docker
+
 #### **YouTube Kurser**
 * [Docker Crash Course](https://www.youtube.com/watch?v=pg19Z8LL06w&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=2&t=132s&pp=gAQBiAQB)
 * [Docker Tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=1&t=7131s&pp=gAQBiAQB)
@@ -91,16 +93,16 @@
 #### **Projects**
 * [My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app): En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret. 
 ---
-### Læringscirkel 
+### Læringscirkel 2 (Uge 36-37): Grundlæggende Microservices i C#
 
-#### **LinkedIn Learning Kurser**
-
-
-#### **Scrimba Kursus**
-
+#### **Books** 
+* [.NET Microservices: Architecture for Containerized .NET Applications](https://learn.microsoft.com/da-dk/dotnet/architecture/microservices/?WT.mc_id=dotnet-35129-website)
+* [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
 
 #### **Articles**
-
+* [Revolutionize Your Systems: The Power of Microservice Architecture](https://www.invixo.com/blog/power-of-microservice-architecture/?utm_term=microservice%20architecture&utm_campaign=2.+Prioritetss%C3%B8geord&utm_source=adwords&utm_medium=ppc&hsa_acc=8436220164&hsa_cam=20220829170&hsa_grp=150131396375&hsa_ad=660574915127&hsa_src=g&hsa_tgt=kwd-410473632933&hsa_kw=microservice%20architecture&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQjwiOy1BhDCARIsADGvQnAN6I6PMXEOl0fCAS_K8UHeQliPKY50dBCr-ChqQfPoaTcBQMmYzXkaAszwEALw_wcB)
+* [How to Deploy Microservice Architecture in Docker](https://middleware.io/blog/microservices-architecture-docker/)
+[The Origination of Microservices, and The Value They Create for Software Developers](https://hackernoon.com/the-origination-of-microservices-and-the-value-they-create-for-software-developers-today-5r333ydl)
 
 #### **Documentation**
 
