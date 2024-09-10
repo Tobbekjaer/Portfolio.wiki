@@ -30,7 +30,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Læs "React Official Documentation" (Introduktion og Hovedkoncepter).
-- **Online kursus:** Følg et introduktionskursus i React, "Learn React" fra Scrimba samt LinkedIn Learning Kurser og YouTube andet materiale.
+- **Online kursus:** Følg et introduktionskursus i React, "Learn React" fra Scrimba samt LinkedIn Learning Kurser og YouTube materiale.
 
 ### Projekter 
 > *[React Projects Repository](https://github.com/Tobbekjaer/React-Projects)*
