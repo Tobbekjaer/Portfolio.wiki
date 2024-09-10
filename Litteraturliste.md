@@ -102,7 +102,7 @@
 #### **Articles**
 * [Revolutionize Your Systems: The Power of Microservice Architecture](https://www.invixo.com/blog/power-of-microservice-architecture/?utm_term=microservice%20architecture&utm_campaign=2.+Prioritetss%C3%B8geord&utm_source=adwords&utm_medium=ppc&hsa_acc=8436220164&hsa_cam=20220829170&hsa_grp=150131396375&hsa_ad=660574915127&hsa_src=g&hsa_tgt=kwd-410473632933&hsa_kw=microservice%20architecture&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQjwiOy1BhDCARIsADGvQnAN6I6PMXEOl0fCAS_K8UHeQliPKY50dBCr-ChqQfPoaTcBQMmYzXkaAszwEALw_wcB)
 * [How to Deploy Microservice Architecture in Docker](https://middleware.io/blog/microservices-architecture-docker/)
-[The Origination of Microservices, and The Value They Create for Software Developers](https://hackernoon.com/the-origination-of-microservices-and-the-value-they-create-for-software-developers-today-5r333ydl)
+* [The Origination of Microservices, and The Value They Create for Software Developers](https://hackernoon.com/the-origination-of-microservices-and-the-value-they-create-for-software-developers-today-5r333ydl)
 
 #### **Documentation**
 
