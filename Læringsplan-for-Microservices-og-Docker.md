@@ -31,12 +31,15 @@ Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg h
 - **Kompetencer:** Udforske hvordan små, selvstændige services kan samarbejde for at skabe en større applikation.
 
 ### Læringsaktiviteter
-- **Litteratursøgning:** Læs "Building Microservices" af Sam Newman (kapitler 1-3).
-- **Online kursus:** Følg et introduktionskursus i microservices med C#, f.eks. "Microservices with ASP.NET Core" fra Udemy.
-- **Eksperimenter:** Implementer en CRUD microservice med C# og ASP.NET Core Web API.
+- **Litteratursøgning:** Læst "Building Microservices" af Sam Newman (kapitler 1-3), .NET Microservices Architecture for Containerized .NET Applications og "Microservices" af Martin Fowler.
+- **Online kursus:** YouTube tutorials og introduktionskursus i microservices med C# "First ASP.NET Core Microservice with Web API CRUD Operations on a MongoDB database".
+- **Eksperimenter:** Implementeringen af en CRUD microservice med C# og ASP.NET Core Web API.
 
 ### Projekter
-- **CRUD microservice:** Byg en simpel REST API ved hjælp af ASP.NET Core, der understøtter Create, Read, Update og Delete operationer, f.eks. en service til at håndtere produktdata.
+- **[Drone Pizza Delivery](https://github.com/Tobbekjaer/DronePizzaDelivery):** En app med to microservices med Web API CRUD-operationer, en Docker Container, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
+
+### Evaluering af Læringscirkel 2: Grundlæggende Microservices i C#
+I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservices-arkitektur går ud på, og hvorfor det er smart at bruge små, selvstændige services. Jeg brugt mere tid på tekstbaserede ressourcer, som bøger og tutorials, og selvom det tog længere tid, har det virkelig fået arbejdet ud i fingrene. Jeg har bygget en CRUD-microservice med C# og ASP.NET Core, og det har givet mig hands-on erfaring med at bygge API'er og arbejde med MongoDB. Mit projekt, Drone Pizza Delivery, gav mig en god forståelse af, hvordan flere microservices kan spille sammen. Det har været en vigtig milepæl i forhold til at nå mine langsigtede mål om at blive stærk inden for microservices. 
 
 ---
 
