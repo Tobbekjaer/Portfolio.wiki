@@ -36,7 +36,8 @@
 
 #### **Projects**
 * [Static React App](https://static-react-app-project1.netlify.app/): A Static React App to get familiar with JSX, Custom Components and Styling.
-* [AirBnb Experiences Clone](https://chipper-fox-8a578d.netlify.app/): An React App working with JSX, Custom Components, Props and Data Mapping.
+* [AirBnb Experiences Clone](https://classy-chebakia-9284e7.netlify.app/): An React App working with JSX, Custom Components, Props and Data Mapping.
+* Meme Generator: En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
 
 ---
 ### Læringscirkel 3 (Uge 38-39): Avanceret React
