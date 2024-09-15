@@ -39,7 +39,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 * Meme Generator: En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
 
 ### Evaluering af Læringscirkel 2: Introduktion til React
-
+I denne læringscirkel har jeg fået styr på React’s grundprincipper som komponentbaseret arkitektur og JSX. Jeg har arbejdet med at udvikle simple, interaktive komponenter og har opnået erfaring med mere avancerede principper som state management og props. Jeg har ikke nået helt så meget, som jeg gerne ville, fordi der har været mange nye begreber og koncepter, som jeg har forsøgt at gøre til færdigheder og kompetencer. Selvom der har været mange nye koncepter at lære føjer jeg mig bedre rustet til at udvikle komplekse webapplikationer. Denne cirkel har effektivt bygget videre på mine JavaScript-færdigheder og forberedt mig på at arbejde med avancerede React-funktioner i de næste læringsmål.
 
 ---
 
