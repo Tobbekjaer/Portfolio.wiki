@@ -38,6 +38,9 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 * [AirBnb Experiences Clone](https://classy-chebakia-9284e7.netlify.app/): En React App, der går i dybden med JSX og Custom Components samt Props og Data Mapping.
 * Meme Generator: En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
 
+### Evaluering af Læringscirkel 2: Introduktion til React
+
+
 ---
 
 ## Læringscirkel 3 (Uge 38-39): Avanceret React
