@@ -56,6 +56,7 @@ I denne læringscirkel har jeg fået styr på React’s grundprincipper som komp
 - **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
 
 ### Projekter
+> *[React Projects Repository](https://github.com/Tobbekjaer/React-Projects)*
 - [Notes App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database.
 - [Todo List App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Todo-liste applikation, hvor du kan tilføje, slette og markerer opgaver som afsluttet. Todo-listen gemmes i Local Storage.
 - Autentifikation: Byg en simpel brugerregistrerings- og loginfunktion ved hjælp af React Hooks og Redux for at håndtere state management.
