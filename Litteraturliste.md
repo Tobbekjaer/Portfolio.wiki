@@ -55,8 +55,10 @@
 
 #### **Documentation**
 * [React.dev Official Documentation](https://react.dev/learn)
+[MDN Web Docs](https://developer.mozilla.org/en-US/)
 
 #### **Projects**
+* Toby's Notes App: En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database. 
 
 ---
 ### Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services
