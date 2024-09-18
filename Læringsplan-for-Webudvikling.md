@@ -35,8 +35,8 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 ### Projekter 
 > *[React Projects Repository](https://github.com/Tobbekjaer/React-Projects)*
 - [Static React App](https://static-react-app-project1.netlify.app/): En Static React App for at lære JSX, Custom Components og Styling.
-* [AirBnb Experiences Clone](https://classy-chebakia-9284e7.netlify.app/): En React App, der går i dybden med JSX og Custom Components samt Props og Data Mapping.
-* [Meme Generator](https://github.com/Tobbekjaer/React-Projects): En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
+* AirBnb Experiences Clone](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En React App, der går i dybden med JSX og Custom Components samt Props og Data Mapping.
+* [Meme Generator](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
 
 ### Evaluering af Læringscirkel 2: Introduktion til React
 I denne læringscirkel har jeg fået styr på React’s grundprincipper som komponentbaseret arkitektur og JSX. Jeg har arbejdet med at udvikle simple, interaktive komponenter og har opnået erfaring med mere avancerede principper som state management og props. Jeg har ikke nået helt så meget, som jeg gerne ville, fordi der har været mange nye begreber og koncepter, som jeg har forsøgt at gøre til færdigheder og kompetencer. Selvom der har været mange nye koncepter at lære føjer jeg mig bedre rustet til at udvikle komplekse webapplikationer. Denne cirkel har effektivt bygget videre på mine JavaScript-færdigheder og forberedt mig på at arbejde med avancerede React-funktioner i de næste læringsmål.
@@ -56,6 +56,7 @@ I denne læringscirkel har jeg fået styr på React’s grundprincipper som komp
 - **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
 
 ### Projekter
+- [Notes App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database.
 - **To-do liste:** Byg en to-do liste applikation, hvor brugerens opgaver bliver gemt i browserens Local Storage, så de forbliver tilgængelige ved genindlæsning af siden.
 - **Autentifikation:** Byg en simpel brugerregistrerings- og loginfunktion ved hjælp af React Hooks og Redux for at håndtere state management.
 
