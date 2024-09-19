@@ -55,6 +55,7 @@
 #### **Documentation**
 * [React.dev Official Documentation](https://react.dev/learn)
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
+* [Develop with Vite](https://vitejs.dev/)
 
 #### **Projects**
 * [Notes App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database.
