@@ -44,7 +44,6 @@
 
 #### **LinkedIn Learning Kurser**
 * 
-* 
 
 #### **Scrimba Kursus**
 * [Learn React Full Course](https://v2.scrimba.com/learn-react-c0e)
@@ -60,6 +59,8 @@
 #### **Projects**
 * [Notes App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database.
 * [Todo List App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Todo-liste applikation, hvor du kan tilføje, slette og markerer opgaver som afsluttet. Todo-listen gemmes i Local Storage.
+* [Tenzies Game](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): Et sjov spil Tenzies, hvor du kan rulle og holde på terningerne indtil du har 10 ens.
+
 
 ---
 ### Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services
