@@ -97,6 +97,7 @@
 #### **Articles**
 * [What is Docker? A Revolutionary Change in Cloud Computing](https://logz.io/blog/what-is-docker/)
 * [What is Docker Cloud?](https://www.geeksforgeeks.org/what-is-docker-cloud/)
+* [What’s the Difference Between Docker Images and Containers?](https://aws.amazon.com/compare/the-difference-between-docker-images-and-containers/)
 
 #### **Documentation**
 * [Docker Introduction](https://docker-curriculum.com/#introduction)
