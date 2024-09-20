@@ -48,9 +48,13 @@
 #### **Scrimba Kursus**
 * [Learn React Full Course](https://v2.scrimba.com/learn-react-c0e)
 
+#### **YouTube Kurser**
+* [Learn React Router v6 In 45 Minutes](https://www.youtube.com/watch?v=Ul3y1LXxzdU)
+* [Learn React Router v6 – Full Course](https://www.youtube.com/watch?v=SMq1IQRweDc)
 
 #### **Articles**
-
+* [Introduction to Routing in React](https://reactrouter.com/en/main/start/overview)
+* [Ultimate React Router v6 Guide](https://blog.webdevsimplified.com/2022-07/react-router/)
 
 #### **Documentation**
 * [React.dev Official Documentation](https://react.dev/learn)
