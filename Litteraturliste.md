@@ -43,7 +43,7 @@
 ### Læringscirkel 3 (Uge 38-39): Avanceret React
 
 #### **LinkedIn Learning Kurser**
-* 
+* [React.js Essential Training](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-js-essential-training-14836121%3Ftrk%3Dshare_ent_url%26shareId%3DU5QnldiWSCymnEnMYEXnOA%253D%253D)
 
 #### **Scrimba Kursus**
 * [Learn React Full Course](https://v2.scrimba.com/learn-react-c0e)
