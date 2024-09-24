@@ -36,7 +36,7 @@ Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg h
 - **Eksperimenter:** Implementeringen af en CRUD microservice med C# og ASP.NET Core Web API.
 
 ### Projekter
-- **[Drone Pizza Delivery](https://github.com/Tobbekjaer/DronePizzaDelivery):** En app med to microservices med Web API CRUD-operationer, en Docker Container, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
+- **[Drone Pizza Delivery v1](https://github.com/Tobbekjaer/DronePizzaDelivery):** En app med to microservices med Web API CRUD-operationer, en Docker Container, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ### Evaluering af Læringscirkel 2: Grundlæggende Microservices i C#
 I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservices-arkitektur går ud på, og hvorfor det er smart at bruge små, selvstændige services. Jeg brugt mere tid på tekstbaserede ressourcer, som bøger og tutorials, og selvom det tog længere tid, har det virkelig fået arbejdet ud i fingrene. Jeg har bygget en CRUD-microservice med C# og ASP.NET Core, og det har givet mig hands-on erfaring med at bygge API'er og arbejde med MongoDB. Mit projekt, Drone Pizza Delivery, gav mig en god forståelse af, hvordan flere microservices kan spille sammen. Det har været en vigtig milepæl i forhold til at nå mine langsigtede mål om at blive stærk inden for microservices. 
@@ -56,7 +56,7 @@ I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservi
 - **Eksperimenter:** Byg en applikation med to C#-baserede microservices, der kommunikerer via REST API'er, og orkestrer dem med Docker Compose.
 
 ### Projekter
-* [Drone Pizza Delivery](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, orkestreret med Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
+* [Drone Pizza Delivery v2](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, orkestreret med Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ---
 
