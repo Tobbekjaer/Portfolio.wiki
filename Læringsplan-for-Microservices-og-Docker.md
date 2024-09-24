@@ -52,11 +52,11 @@ I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservi
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Studér Docker Compose dokumentation og tutorials.
-- **Online kursus:** Følg et kursus om Docker Compose og microservices med C#, f.eks. fra Pluralsight eller Udemy.
-- **Eksperimenter:** Byg en applikation med to C#-baserede microservices (f.eks. en frontend og en backend), der kommunikerer via REST API'er, og orkestrer dem med Docker Compose.
+- **Online kursus:** Følg .NET kurser om multi-container apps og Docker Compose samt brugen af Docker i sammenhæng med microservices med C#.
+- **Eksperimenter:** Byg en applikation med to C#-baserede microservices, der kommunikerer via REST API'er, og orkestrer dem med Docker Compose.
 
 ### Projekter
-- **Orkestrering af microservices:** Byg to microservices i C#: en til brugerhåndtering og en til produktkatalog, og orkestrer dem med Docker Compose.
+* [Drone Pizza Delivery](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, orkestreret med Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ---
 
