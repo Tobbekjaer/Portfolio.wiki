@@ -121,24 +121,42 @@
 * [First ASP.NET Core Microservice with Web API CRUD Operations on a MongoDB database [Clean Architecture]](https://www.hosting.work/aspnet-core-microservice-web-api-crud-mongodb/)
 
 #### **Projects**
-* [Drone Pizza Delivery](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
+* [Drone Pizza Delivery v1](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, bruger Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ---
-### Læringscirkel 
-
-#### **LinkedIn Learning Kurser**
-
-
-#### **Scrimba Kursus**
-
+### Læringscirkel 3 (Uge 38-39): Docker Compose og Servicekommunikation med C#
 
 #### **Articles**
+* [What is Docker Compose and how to use it?](https://www.freecodecamp.org/news/what-is-docker-compose-how-to-use-it/)
+* [Docker-Compose Tutorial](https://adamtheautomator.com/docker-compose-tutorial/)
 
+#### **YouTube**
+* [Docker Compose will blow your mind!!](https://www.youtube.com/watch?v=DM65_JyGxCo)
+* [Docker Compose Tutorial](https://www.youtube.com/watch?v=HG6yIjZapSA)
+* [What are microservices?!?!? Let’s build one with .NET and Docker!](https://www.youtube.com/watch?v=DFDbh1c9zyE)
 
 #### **Documentation**
+* [Docs Docker]( https://docs.docker.com/compose/)
+* [Architecting container and microservice-based applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/)
+* [Designing and Developing Multi-Container and Microservice-Based .NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/)
 
+#### **Books** 
+* [.NET Microservices: Architecture for Containerized .NET Applications](https://learn.microsoft.com/da-dk/dotnet/architecture/microservices/?WT.mc_id=dotnet-35129-website)
+* [Microservices by Martin Fowler](https://martinfowler.com/articles/microservices.html)
+* [Microservice Prerequisites](https://martinfowler.com/bliki/MicroservicePrerequisites.html)
+* "Building Microservices" af Sam Newman (kapitler 1-3)
+* [Containerized Docker Application Lifecycle](https://dotnet.microsoft.com/en-us/download/e-book/microservices-devops/pdf)
+
+#### **Courses**
+* [Designing and Developing Multi-Container and Microservice-Based .NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/)
+* [Create a Docker app](https://learn.microsoft.com/en-us/visualstudio/docker/tutorials/docker-tutorial)
+* [Create multi-container apps with MySQL and Docker Compose](https://learn.microsoft.com/en-us/visualstudio/docker/tutorials/tutorial-multi-container-app-mysql?source=recommendations&tabs=windows%2Cvisual-studio-code)
+* [Build a containerized web application with Docker](https://learn.microsoft.com/en-us/training/modules/intro-to-containers/?source=recommendations)
+* [Use a Docker container as a development environment](https://learn.microsoft.com/en-us/training/modules/use-docker-container-dev-env-vs-code/?source=recommendations)
+* [Build your first microservice with .NET](https://learn.microsoft.com/en-us/training/modules/dotnet-microservices/?source=recommendations)
 
 #### **Projects**
+* [Drone Pizza Delivery v2](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, bruger Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ---
 ### Læringscirkel 
