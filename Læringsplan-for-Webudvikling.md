@@ -67,7 +67,7 @@ I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state
 
 ---
 
-### Læringscirkel 4: React og Integration med Eksterne Services
+### Læringscirkel 4 (Uge 40-41): React og Integration med Eksterne Services
 
 **Mål:**
 
