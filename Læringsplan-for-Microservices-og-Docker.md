@@ -64,7 +64,6 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 
 ---
 
-
 ## Læringscirkel 4 (Uge 40-41): Frontend og Backend Containerization
 
 ### Mål
