@@ -52,15 +52,18 @@ I denne læringscirkel har jeg fået styr på React’s grundprincipper som komp
 
 ### Læringsaktiviteter
 - **Litteratursøgning:** Dyk ned i avancerede emner i React-dokumentationen, såsom "Hooks" og "State Management".
-- **Online kursus:** Følg et kursus om React Hooks og Redux, f.eks. fra Egghead.io eller Udemy.
-- **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
+- **Online kursus:** Følg et kursus om React Hooks og React Router.
+- **Eksperimenter:** Udvikle applikationer, der inkluderer med forskellige React Hooks og applikationsnavigation med React Router.
 
 ### Projekter
 > *[React Projects Repository](https://github.com/Tobbekjaer/React-Projects)*
 - [Notes App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Notes App, der dynamisk opdaterer og gemmer data i en Firebase database.
 - [Todo List App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En funktionel Todo-liste applikation, hvor du kan tilføje, slette og markerer opgaver som afsluttet. Todo-listen gemmes i Local Storage.
 - [Tenzies Game](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): Et sjov spil Tenzies, hvor du kan rulle og holde på terningerne indtil du har 10 ens.
-- Autentifikation: Byg en simpel brugerregistrerings- og loginfunktion ved hjælp af React Hooks og Redux for at håndtere state management.
+- [React Router App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En simpel applikation bygget til at arbejde med navigation i en React applikation med React Router. 
+
+### Evaluering af Læringscirkel 3: Avanceret React
+I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state management og React Router. Det har været spændende at arbejde med mere komplekse datahåndteringer og komponenthierarkier. Selvom jeg følte, at jeg er gået lidt i stå i forhold til praktisk anvendelse, ser jeg frem til at anvende mine færdigheder i en projektrelateret sammenhæng. Vi skal bygge en React-baseret hjemmeside for Museum Moss, som integrerer med et headless WordPress CMS via API. Dette vil være en fantastisk mulighed for at designe, udvikle og optimere en fuld frontend-applikation.
 
 ---
 
@@ -75,6 +78,7 @@ I denne læringscirkel har jeg fået styr på React’s grundprincipper som komp
 - **Litteratursøgning:** Læs om integration af API'er i React, herunder brugen af Axios og Fetch.
 - **Online kursus:** Følg en lektion om asynkron datahåndtering i React, f.eks. via freeCodeCamp eller Udemy.
 - **Eksperimenter:** Implementer en applikation, der henter data fra en offentlig API (f.eks. en vejr-app, der viser vejrinformationer for brugerens placering).
+- **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
 
 ### Projekter
 - **Vejr-applikation:** Byg en simpel vejr-applikation i React, der henter data fra OpenWeatherMap API og viser vejret for en given by.
