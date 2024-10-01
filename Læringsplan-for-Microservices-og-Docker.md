@@ -58,6 +58,10 @@ I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservi
 ### Projekter
 * [Drone Pizza Delivery v2](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, orkestreret med Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
+### Evaluering af Læringscirkel 3: Docker Compose og Servicekommunikation med C#
+Denne læringscirkel har givet mig bedre styr på, hvordan man orkestrerer microservices med Docker Compose, og hvordan de kan kommunikere via REST API'er i C#. Jeg har virkelig fået øjnene op for, hvordan Docker og Microservices hænger sammen i forhold til hyppige udrulninger.
+Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger en React-webapp. Jeg overvejer at køre både applikationen og WordPress-backenden i Docker, og måske hoste med Azure. Det bliver godt at afprøve mine nye færdigheder i et konkret projekt!
+
 ---
 
 ## Læringscirkel 4 (Uge 40-41): Avanceret Microservices og Skalering i C#
