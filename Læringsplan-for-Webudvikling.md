@@ -67,18 +67,25 @@ I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state
 
 ---
 
-## Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services
+### Læringscirkel 4: React og Integration med Eksterne Services
 
-### Mål
-- **Viden:** Lære hvordan man integrerer React-applikationer med eksterne API'er.
-- **Færdigheder:** Implementere API-kald i React og håndtere asynkron datahåndtering.
-- **Kompetencer:** Oprette en fuldt fungerende React-applikation, der interagerer med en ekstern backend-service.
+**Mål:**
 
-### Læringsaktiviteter
-- **Litteratursøgning:** Læs om integration af API'er i React, herunder brugen af Axios og Fetch.
-- **Online kursus:** Følg en lektion om asynkron datahåndtering i React, f.eks. via freeCodeCamp eller Udemy.
-- **Eksperimenter:** Implementer en applikation, der henter data fra en offentlig API (f.eks. en vejr-app, der viser vejrinformationer for brugerens placering).
-- **Eksperimenter:** Implementer en funktion, hvor brugeren kan registrere sig/logge ind, og hvor dataen gemmes centralt med Redux.
+- **Viden:** Lær at designe og strukturere en React-app fra bunden, med fokus på best practices for single-page applications (SPA). Forstå, hvordan man integrerer eksterne API’er, som WordPress' headless CMS.
+- **Færdigheder:** Design en kompleks frontend-applikation i React, der henter og viser data fra et WordPress CMS via API-kald.
+- **Kompetencer:** Byg en fuld frontend-løsning, der kan håndtere forskellige layout- og datahåndteringsbehov for Vildmose Museet og Dorf Møllegård. Brug React Router til navigation og adskille de to museers indhold gennem forskellig design.
 
-### Projekter
-- **Vejr-applikation:** Byg en simpel vejr-applikation i React, der henter data fra OpenWeatherMap API og viser vejret for en given by.
+**Læringsaktiviteter:**
+
+- **React-dokumentation:** Gennemgå React best practices for design af komponenter og dataflow. Fokusér på "How to Think in React" til at dele applikationen op i genanvendelige komponenter.
+- **WordPress API integration:** Læs om REST API integration i React, især med headless WordPress.
+- **Hooks og State Management:** Udforsk React Hooks (`useEffect`, `useState`) til at håndtere API-kald og dynamisk data.
+
+**Projekter:**
+
+- **Museumsprojektet:** Design frontenden til Museum Moss, hvor du adskiller design og indhold for de to museer. Implementer API-integration, så indholdet hentes dynamisk fra WordPress backend.
+
+### Evaluering af Læringscirkel 4: React og Integration med Eksterne Services
+
+
+---
