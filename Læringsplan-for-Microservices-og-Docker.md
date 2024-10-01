@@ -64,17 +64,24 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 
 ---
 
-## Læringscirkel 4 (Uge 40-41): Avanceret Microservices og Skalering i C#
 
-### Mål
-- **Viden:** Forstå skalering og load balancing i microservices-arkitektur.
-- **Færdigheder:** Implementere avancerede features som skalering og load balancing med Docker og C#.
-- **Kompetencer:** Bygge en skalerbar applikation ved hjælp af Docker og microservices i C#.
+### Læringscirkel 4: Frontend og Backend Containerization
 
-### Læringsaktiviteter
-- **Litteratursøgning:** Læs om skalering og load balancing i microservices.
-- **Online kursus:** Følg et kursus om avancerede microservices emner med C#, f.eks. "Advanced Microservices with ASP.NET Core" fra Udemy.
-- **Eksperimenter:** Implementer en load balancer mellem to C# microservices og brug Docker til at skalere dem.
+**Mål:**
 
-### Projekter
-- **Skalering:** Byg en C# microservice, der håndterer brugerdata, og skalér den ved at køre flere instanser med Docker Compose og load balancing.
+- **Viden:** Forstå hvordan man containeriserer en udviklingsopsætning med Docker, hvor både React frontend og WordPress backend kører i separate Docker-containere.
+- **Færdigheder:** Opsæt Docker til at køre WordPress som headless CMS samt MySQL database. Integrér Docker Compose til at administrere flere containere i udviklingsmiljøet.
+- **Kompetencer:** Brug Docker til at sikre en konsistent udviklingsopsætning for både frontend og backend, så projektet let kan deployeres på Azure.
+
+**Læringsaktiviteter:**
+
+- **Docker-dokumentation:** Læs om opsætning af flere containere med Docker Compose, og hvordan man opsætter en udviklingspipeline, der inkluderer frontend og backend.
+- **Headless WordPress:** Brug WordPress Docker Image og bind det til en MySQL container for at køre headless CMS.
+
+**Projekter:**
+
+- **Containerize Museum Moss:** Opsæt hele projektet (React, WordPress, MySQL) i Docker-containere og integrér Docker Compose til at orkestrere hele miljøet.
+
+### Evaluering af Læringscirkel 4: Frontend og Backend Containerization
+
+---
