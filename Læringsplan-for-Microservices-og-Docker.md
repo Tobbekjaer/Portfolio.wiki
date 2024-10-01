@@ -65,23 +65,24 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 ---
 
 
-### Læringscirkel 4: Frontend og Backend Containerization
+## Læringscirkel 4 (Uge 40-41): Frontend og Backend Containerization
 
-**Mål:**
+### Mål
 
 - **Viden:** Forstå hvordan man containeriserer en udviklingsopsætning med Docker, hvor både React frontend og WordPress backend kører i separate Docker-containere.
 - **Færdigheder:** Opsæt Docker til at køre WordPress som headless CMS samt MySQL database. Integrér Docker Compose til at administrere flere containere i udviklingsmiljøet.
 - **Kompetencer:** Brug Docker til at sikre en konsistent udviklingsopsætning for både frontend og backend, så projektet let kan deployeres på Azure.
 
-**Læringsaktiviteter:**
+### Læringsaktiviteter
 
 - **Docker-dokumentation:** Læs om opsætning af flere containere med Docker Compose, og hvordan man opsætter en udviklingspipeline, der inkluderer frontend og backend.
 - **Headless WordPress:** Brug WordPress Docker Image og bind det til en MySQL container for at køre headless CMS.
 
-**Projekter:**
+### Projekter
 
 - **Containerize Museum Moss:** Opsæt hele projektet (React, WordPress, MySQL) i Docker-containere og integrér Docker Compose til at orkestrere hele miljøet.
 
 ### Evaluering af Læringscirkel 4: Frontend og Backend Containerization
+
 
 ---
