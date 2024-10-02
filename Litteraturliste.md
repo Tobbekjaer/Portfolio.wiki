@@ -92,6 +92,8 @@
 
 #### **Projects**
 ---
+[Designmanual.pdf](https://github.com/user-attachments/files/17235521/Designmanual.pdf)
+
 
 ## Litteratur for Microservices og Docker
 
