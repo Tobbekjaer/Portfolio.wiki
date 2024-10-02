@@ -80,7 +80,6 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 ### Projekter
 
 - **Containerize Museum Moss:** Opsæt hele projektet (React, WordPress, MySQL) i Docker-containere og integrér Docker Compose til at orkestrere hele miljøet.
-- **[Thinking in React (A Step-by-Step Guide).pdf](https://github.com/user-attachments/files/17235548/Thinking.in.React.A.Step-by-Step.Guide.pdf):** En tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
 
 
 ### Evaluering af Læringscirkel 4: Frontend og Backend Containerization
