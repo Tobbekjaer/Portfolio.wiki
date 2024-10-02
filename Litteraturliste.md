@@ -91,9 +91,10 @@
 * [Redux Fundamentals (Redux.js)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 
 #### **Projects**
----
-[Designmanual.pdf](https://github.com/user-attachments/files/17235521/Designmanual.pdf)
+* [Thinking in React (A Step-by-Step Guide).pdf](https://github.com/user-attachments/files/17235548/Thinking.in.React.A.Step-by-Step.Guide.pdf): Opret en tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
 
+
+---
 
 ## Litteratur for Microservices og Docker
 
