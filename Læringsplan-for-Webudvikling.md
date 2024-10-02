@@ -78,6 +78,7 @@ I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state
 **Læringsaktiviteter:**
 
 - **React-dokumentation:** Gennemgå React best practices for design af komponenter og dataflow. Fokusér på "How to Think in React" til at dele applikationen op i genanvendelige komponenter.
+- **Thinking in React: A Step-by-Step Guide:** Opret en tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
 - **WordPress API integration:** Læs om REST API integration i React, især med headless WordPress.
 - **Hooks og State Management:** Udforsk React Hooks (`useEffect`, `useState`) til at håndtere API-kald og dynamisk data.
 
