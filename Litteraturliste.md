@@ -68,20 +68,27 @@
 
 
 ---
-### Læringscirkel 4 (Uge 40-41): Integration med Eksterne Services
+### Læringscirkel 4 (Uge 40-41): React og Integration med Eksterne Services
+
 
 #### **LinkedIn Learning Kurser**
-* 
-* 
-
-#### **Scrimba Kursus**
-
+* [ React: Software Architecture](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-software-architecture%3Ftrk%3Dshare_ent_url%26shareId%3DgmglVP%252B%252FShOZC1G5bon9rQ%253D%253D)
+* [React: Design Patterns](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-design-patterns%3Ftrk%3Dshare_ent_url%26shareId%3Dcba5gsP9SBOx%252BLYYiKFMgg%253D%253D)
+* [React: Working with APIs](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-working-with-apis-22613064%3Ftrk%3Dshare_ent_url%26shareId%3D8yegtPbdSrSVzZei2aqR8g%253D%253D)
+* [Learning Redux Toolkit](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Flearning-redux-toolkit%3Ftrk%3Dshare_ent_url%26shareId%3DQava82EcSnKMnmjCJBtsug%253D%253D)
 
 #### **Articles**
-
+* [Thinking in React](https://react.dev/learn/thinking-in-react)
+* [Web Design using React](https://www.institutedata.com/blog/web-design-using-react/)
+* [Building a website with React.js: Everything you should know](https://coaxsoft.com/blog/building-a-website-with-react-js)
+* [A Comprehensive Guide to React Design Patterns](https://radixweb.com/blog/react-design-patterns)
+* [Best Practices and Design Patterns in React.js](https://medium.com/@obrm770/best-practices-and-design-patterns-in-react-js-for-high-quality-applications-6b203be747fb)
+* [React best practices for single-page web applications](https://graph.digital/blog/react-best-practices)
+* [Build a Successful Single-Page Application Using React.js](https://www.maxaix.com/blog/how-to-build-a-successful-single-page-application-using-react-js/)
 
 #### **Documentation**
 * [React.dev Official Documentation](https://react.dev/learn)
+* [Redux Fundamentals (Redux.js)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 
 #### **Projects**
 ---
