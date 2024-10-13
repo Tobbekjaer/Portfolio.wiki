@@ -92,7 +92,7 @@
 
 #### **Projects**
 * [Thinking in React (A Step-by-Step Guide).pdf](https://github.com/user-attachments/files/17235548/Thinking.in.React.A.Step-by-Step.Guide.pdf): Opret en tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
-* **Opstart af 4. semester projekt:** En mock-up-website bygget med React for at fremvise layout og navigation til Museum Moss.
+* **Museumsprojektet:** Opstart af 4. semester projekt med design af frontend til Museum Moss, hvor jeg adskiller design og indhold for de to museer og simulerer layout og navigation på websiden.
 
 
 ---
