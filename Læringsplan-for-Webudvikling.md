@@ -84,7 +84,7 @@ I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state
 
 **Projekter:**
 
-- **Museumsprojektet:** Design frontenden til Museum Moss, hvor du adskiller design og indhold for de to museer. Implementer API-integration, så indholdet hentes dynamisk fra WordPress backend.
+- **Museumsprojektet:** Opstart af 4. semester projekt med design af frontend til Museum Moss, hvor jeg adskiller design og indhold for de to museer og simulerer layout og navigation på websiden.
 - **[Thinking in React (A Step-by-Step Guide).pdf](https://github.com/user-attachments/files/17235548/Thinking.in.React.A.Step-by-Step.Guide.pdf):** En tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
 
 ### Evaluering af Læringscirkel 4: React og Integration med Eksterne Services
