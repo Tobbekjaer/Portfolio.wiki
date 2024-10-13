@@ -67,27 +67,28 @@ I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state
 
 ---
 
-## Læringscirkel 4 (Uge 40-41): React og Integration med Eksterne Services
+## Læringscirkel 4 (Uge 40-41): Byg en React Website fra Scratch
 
-**Mål:**
+## Mål:
 
-- **Viden:** Lær at designe og strukturere en React-app fra bunden, med fokus på best practices for single-page applications (SPA). Forstå, hvordan man integrerer eksterne API’er, som WordPress' headless CMS.
-- **Færdigheder:** Design en kompleks frontend-applikation i React, der henter og viser data fra et WordPress CMS via API-kald.
-- **Kompetencer:** Byg en fuld frontend-løsning, der kan håndtere forskellige layout- og datahåndteringsbehov for Vildmose Museet og Dorf Møllegård. Brug React Router til navigation og adskille de to museers indhold gennem forskellig design.
+- **Viden:** Få erfaring med at designe og strukturere en React-applikation fra bunden, med fokus på at anvende best practices for single-page applications (SPA). Forstå, hvordan man integrerer eksterne API’er, som et headless WordPress CMS.
+- **Færdigheder:** Skab en frontend-applikation i React, hvor layout og navigation simuleres. Udvikl et minimal viable produkt (MVP) til det 4. semester projekt for Museum Moss.
+- **Kompetencer:** Arbejd med designfasen i en React-applikation. Anvend viden om layout og navigation til at præsentere en prototype, der adresserer de forskellige behov for Vildmose Museet og Dorf Møllegård.
 
-**Læringsaktiviteter:**
+## Læringsaktiviteter:
 
-- **React-dokumentation:** Gennemgå React best practices for design af komponenter og dataflow. Fokusér på "How to Think in React" til at dele applikationen op i genanvendelige komponenter.
-- **Thinking in React: A Step-by-Step Guide:** Opret en tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
-- **WordPress API integration:** Læs om REST API integration i React, især med headless WordPress.
-- **Hooks og State Management:** Udforsk React Hooks (`useEffect`, `useState`) til at håndtere API-kald og dynamisk data.
+- **React dokumentation og best practices:** Gennemgå React-dokumentation, særligt for komponentbaseret design og dataflow. Lær at tænke i React og strukturer projektet ved at skabe genanvendelige komponenter.
+- **Step-by-Step Guide:** Udvikl din egen guide, der dokumenterer designprocessen trin for trin, baseret på "Thinking in React"-princippet.
+- **Opstart af Museumsprojektet:** Start projektet ved at mødes med Museum Moss og diskutere kravene til hjemmesiden. Simuler layout og navigation for Vildmose Museet og Dorf Møllegård.
+- **Hooks og State Management:** Lær at bruge React Hooks som `useEffect` og `useState` til at håndtere API-kald og dynamisk data.
 
-**Projekter:**
+## Projekter:
 
-- **Museumsprojektet:** Opstart af 4. semester projekt med design af frontend til Museum Moss, hvor jeg adskiller design og indhold for de to museer og simulerer layout og navigation på websiden.
-- **[Thinking in React (A Step-by-Step Guide).pdf](https://github.com/user-attachments/files/17235548/Thinking.in.React.A.Step-by-Step.Guide.pdf):** En tutorial, der gennemgår forudsætningerne for at designe og bygge en hjemmeside med React.
+- **Museum Moss hjemmeside:** Design frontend til Museum Moss’ nye hjemmeside, hvor du simulerer layout og navigation. Fremvis et minimal viable produkt (MVP) som et første skridt i projektet.
+- **[Step-by-Step design guide.pdf](https://github.com/user-attachments/files/17356547/Thinking.in.React.A.Step-by-Step.Guide.pdf):** Opret din egen guide baseret på principperne fra "Thinking in React", der hjælper med at designe hjemmesiden.
 
-### Evaluering af Læringscirkel 4: React og Integration med Eksterne Services
+## Evaluering af Læringscirkel 4: Byg en React Website fra Scratch
 
+Denne læringscirkel har fokuseret på at designe en React-applikation fra bunden. Jeg har dykket ned i, hvordan man strukturerer komponenter, planlægger dataflow og opbygger en applikation med genanvendelige komponenter. Jeg har lavet en egen "step-by-step" designguide, der visualiserer denne proces, og præsenteret en Minimal Viable Product til virksomheden Museum Moss til vores 4. semester projekt. Processen har givet mig en dybere forståelse af, hvordan man tænker i React og oversætter det til en konkret løsning, der kan videreudvikles.
 
 ---
