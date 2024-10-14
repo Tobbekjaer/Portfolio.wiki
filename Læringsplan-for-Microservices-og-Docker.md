@@ -63,26 +63,23 @@ Denne læringscirkel har givet mig bedre styr på, hvordan man orkestrerer micro
 Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger en React-webapp. Jeg overvejer at køre både applikationen og WordPress-backenden i Docker, og måske hoste med Azure. Det bliver godt at afprøve mine nye færdigheder i et konkret projekt!
 
 ---
+## Læringscirkel 4 (Uge 40-41): Udviklingsmiljø i Docker og Headless CMS
 
-## Læringscirkel 4 (Uge 40-41): Frontend og Backend Containerization
+### Mål:
+- **Viden:** Forstå, hvad et headless CMS er, med fokus på WordPress. Undersøg, hvordan man kan bruge en headless backend som WordPress, som virksomheden i vores 4. semester projekt allerede er fortrolige med.
+- **Færdigheder:** Opsæt et udviklingsmiljø med Docker, hvor WordPress kører som et headless CMS. Udforsk WordPress REST API og forstå, hvordan det kan bruges til at levere data til en frontend.
+- **Kompetencer:** Lær, hvordan et headless CMS giver udviklere større fleksibilitet ved at adskille backend og frontend, samt muligheden for at bruge værktøjer som React til frontend-udvikling.
 
-### Mål
+### Læringsaktiviteter:
+- **Headless CMS og WordPress:** Lær, hvordan WordPress fungerer som et headless CMS, og hvilke fordele det giver, især i forhold til fleksibilitet og skalerbarhed.
+- **Docker Opsætning:** Opsæt WordPress og MySQL i Docker-containere og administrer miljøet med Docker Compose.
+- **WordPress REST API:** Undersøg, hvordan WordPress REST API fungerer, samt hvilke muligheder det giver udviklere til at hente og manipulere data via standardprotokoller som JSON.
 
-- **Viden:** Forstå hvordan man containeriserer en udviklingsopsætning med Docker, hvor både React frontend og WordPress backend kører i separate Docker-containere.
-- **Færdigheder:** Opsæt Docker til at køre WordPress som headless CMS samt MySQL database. Integrér Docker Compose til at administrere flere containere i udviklingsmiljøet.
-- **Kompetencer:** Brug Docker til at sikre en konsistent udviklingsopsætning for både frontend og backend, så projektet let kan deployeres på Azure.
+### Projekter:
+- **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
+- **REST API Undersøgelse:** Jeg har kigget nærmere på WordPress REST API og set, hvordan det giver os fleksibilitet til at hente data og vise det i en fremtidig React-frontend.
 
-### Læringsaktiviteter
-
-- **Docker-dokumentation:** Læs om opsætning af flere containere med Docker Compose, og hvordan man opsætter en udviklingspipeline, der inkluderer frontend og backend.
-- **Headless WordPress:** Brug WordPress Docker Image og bind det til en MySQL container for at køre headless CMS.
-
-### Projekter
-
-- **Containerize Museum Moss:** Opsæt hele projektet (React, WordPress, MySQL) i Docker-containere og integrér Docker Compose til at orkestrere hele miljøet.
-
-
-### Evaluering af Læringscirkel 4: Frontend og Backend Containerization
-
+### Evaluering af Læringscirkel 4: Udviklingsmiljø i Docker og Headless CMS:
+I denne læringscirkel har jeg lært, hvordan et headless CMS kan skabe en fleksibel løsning, hvor backend og frontend er frakoblet. Selvom jeg ikke har integreret React endnu, har jeg forstået mulighederne og fordelene ved at bruge WordPress REST API til at kommunikere med frontend. Jeg vil fortsat arbejde videre med Docker-opsætningen for at sikre et stabilt udviklingsmiljø, og jeg ser frem til at arbejde videre med integrationen af dette i næste læringscirkel.
 
 ---
