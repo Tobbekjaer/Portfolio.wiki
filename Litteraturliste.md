@@ -170,24 +170,30 @@
 * [Drone Pizza Delivery v2](https://github.com/Tobbekjaer/DronePizzaDelivery): En app med to microservices med Web API CRUD-operationer, en Docker Container, bruger Docker Compose, kører MongoDB til at gemme data and håndtering af message queues med RabbitMQ.
 
 ---
-### Læringscirkel 
+### Læringscirkel 4 (Uge 40-41): Udviklingsmiljø i Docker og Headless CMS
 
 #### **LinkedIn Learning Kurser**
-
-
-#### **Scrimba Kursus**
-
+* [WordPress: REST API RESTful WordPress through an API](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fwordpress-rest-api-2%3Ftrk%3Dshare_ent_url%26shareId%3D1PmM5raRTDSJW8960i6eoA%253D%253D)
 
 #### **Articles**
+* [Headless Technology With WordPress and Content Management Systems (CMS)](https://wpengine.com/resources/headless-cms-and-wordpress/#Decoupled_vs_headless_CMS)
+* [The State of Headless 2024: Defining the Future of Digital Engagement](https://wpengine.com/resources/the-state-of-headless-global-research-report/)
+* [Headless Roadmap](https://wpengine.com/builders/headless-roadmap/)
+* [WordPress Development: A Beginner’s Guide](https://wpengine.com/resources/wordpress-development-a-beginners-guide/)
+* [What is a decoupled CMS?](https://www.contentstack.com/cms-guides/decoupled-cms)
+* [What is a headless CMS?](https://www.contentstack.com/cms-guides/headless-cms)
+* [The Ultimate Guide To The WordPress REST API (PDF)](https://wpengine.com/resources/the-ultimate-guide-to-the-wordpress-rest-api/)
+* [Where to Start With Headless WordPress](https://deliciousbrains.com/where-to-start-with-headless-wordpress/)
 
+#### **YouTube**
+* [WordPress Tutorial for Beginners](https://www.youtube.com/watch?v=UT3No6nswz8)
+* [Build a solid WordPress dev environment with Docker](https://www.youtube.com/watch?v=kIqWxjDj4IU&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=36&t=610s)
 
 #### **Documentation**
-
+* [WordPress Documentation](https://developer.wordpress.org/)
+* [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
 
 #### **Projects**
+* **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
 
-
-
-
-
-
+---
