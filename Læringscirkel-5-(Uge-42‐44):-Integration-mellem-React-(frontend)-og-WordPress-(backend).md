@@ -2,19 +2,29 @@
 
 **Mål:**
 
-- **Viden:** Forstå hvordan man integrerer en React frontend med et headless WordPress CMS backend via REST API'er, når begge systemer kører i separate Docker-containere.
-- **Færdigheder:** Opsæt og kør både frontend (React) og backend (WordPress) i containere, og implementer API-kommunikation mellem de to systemer. Lær at køre, teste, og debugge hele systemet lokalt, inden du deployer det.
-- **Kompetencer:** Byg en fuldt funktionel applikation, hvor frontend henter dynamisk indhold fra backend via API'er. 
+- **Viden:** Forstå integrationen af React med et headless WordPress CMS via REST API, når begge kører i en samlet Docker Compose-fil.
+
+- **Færdigheder:** Opsæt og kør både frontend og backend i en samlet Docker Compose-konfiguration. Implementér og test API-kommunikationen mellem de to systemer.
+
+- **Kompetencer:** Byg en funktionel applikation, hvor React henter dynamisk indhold fra WordPress og evaluer brugen af microservices.
 
 **Læringsaktiviteter:**
 
-- **Docker til integration:** Gennemgå hvordan man bruger Docker Compose til at køre flere containere samtidig og sikre at både React og WordPress kører fejlfrit i deres respektive containere.
-- **API-kommunikation:** Udforsk REST API-kommunikation, og lær at håndtere både synkrone og asynkrone API-kald i React for at hente data fra WordPress.
-- **Test lokalt:** Lær hvordan du kører hele applikationen lokalt i Docker-containere for at sikre, at integrationen fungerer, inden du deployer den til et produktionsmiljø som Azure.
+- **Docker Compose:** Opret en samlet `docker-compose.yml`-fil for at køre både React og WordPress samt en database med én kommando.
+
+- **Enkelhed i udvikling:** Implementér `docker-compose up` for at starte hele systemet og gøre det lettere for udviklere at sætte det op lokalt.
+
+- **Konsistens:** Sørg for, at backend og frontend kører under ensartede miljøforhold, hvilket letter fejlsøgning.
+
+- **Netværkskommunikation:** Gør det muligt for React-appen at kommunikere direkte med WordPress via containerens hostname, hvilket Docker Compose automatisk opsætter.
+
+- **Webudvikling med Postman:** Brug Postman til at navigere og forstå responsdata fra WordPress REST API-endpoints, hvilket giver mig indsigt i, hvordan data struktureres og kan anvendes i React-applikationen.
 
 **Projekter:**
-- **Museum Moss hjemmeside:** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API.
 
----
+- **Museum Moss hjemmeside:** Integrér React med WordPress som headless CMS via REST API og brug den samlede Docker Compose-konfiguration til at containerisere hele udviklingsmiljøet.
 
-### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend)
+### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend):
+
+I denne læringscirkel har jeg arbejdet på at udvikle en samlet Docker Compose-fil for både frontend og backend. Jeg har også brugt Postman til at forstå og navigere i responsdata fra WordPress REST API, hvilket er afgørende for at implementere effektiv API-kommunikation i min React-app. Næste skridt inkluderer test af API-integration og udforskning af microservices i projektet.
+
