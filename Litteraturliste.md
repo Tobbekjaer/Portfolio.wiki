@@ -1,5 +1,4 @@
 ## Litteratur for Webudvikling med JavaScript og React
----
 
 ### Læringscirkel 1 (Uge 34-35): Grundlæggende JavaScript
 
