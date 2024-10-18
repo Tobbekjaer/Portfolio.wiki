@@ -195,5 +195,27 @@
 
 #### **Projects**
 * **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
-
 ---
+## Litteratur for Integration mellem React og WordPress
+---
+### Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
+
+#### **LinkedIn Learning Kurser**
+* [WordPress: REST API RESTful WordPress through an API](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fwordpress-rest-api-2%3Ftrk%3Dshare_ent_url%26shareId%3D1PmM5raRTDSJW8960i6eoA%253D%253D)
+
+#### **Articles**
+* 
+
+#### **YouTube**
+* [WordPress Tutorial for Beginners](https://www.youtube.com/watch?v=UT3No6nswz8)
+* [Build a solid WordPress dev environment with Docker](https://www.youtube.com/watch?v=kIqWxjDj4IU&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=36&t=610s)
+* [Modern Data Fetching in React (Complete Guide)](https://www.youtube.com/watch?v=MBlZ8Wzkbi4)
+* [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&t=598s)
+* [Exploring The Wordpress REST API & React Integration ](https://www.youtube.com/watch?v=fFNXWinbgro)
+
+#### **Documentation**
+* [WordPress Documentation](https://developer.wordpress.org/)
+* [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
+
+#### **Projects**
+* **Museum Moss hjemmeside:** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
