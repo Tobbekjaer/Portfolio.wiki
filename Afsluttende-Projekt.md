@@ -1,6 +1,6 @@
 ---
 
-# Afsluttende Projekt (Uge 44-48)
+# Afsluttende Projekt (Uge 45-48)
 
 ## Mål
 - **Viden:** Kombinere og anvende al tidligere læring i et fuldt integreret slutprojekt.
