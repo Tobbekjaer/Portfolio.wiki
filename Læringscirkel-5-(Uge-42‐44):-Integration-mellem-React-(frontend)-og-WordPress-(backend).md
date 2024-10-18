@@ -1,4 +1,4 @@
-### Læringscirkel 5 (Uge 42-43): Integration mellem React (frontend) og WordPress (backend)
+### Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
 
 **Mål:**
 
