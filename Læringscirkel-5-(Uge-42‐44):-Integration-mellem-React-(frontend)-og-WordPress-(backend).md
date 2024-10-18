@@ -13,8 +13,7 @@
 - **Test lokalt:** Lær hvordan du kører hele applikationen lokalt i Docker-containere for at sikre, at integrationen fungerer, inden du deployer den til et produktionsmiljø som Azure.
 
 **Projekter:**
-
-- **Integration af Museum Moss:** Fuldfør integrationen mellem React frontend og WordPress backend ved at opsætte API-kald fra frontend til backend. Test systemet i et lokalt udviklingsmiljø ved at køre alle dele i Docker-containere. Gør klar til at deploye systemet på Azure.
+- **Museum Moss hjemmeside:** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API.
 
 ---
 
