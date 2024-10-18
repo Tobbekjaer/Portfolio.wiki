@@ -1,5 +1,6 @@
 ## Litteratur for Webudvikling med JavaScript og React
 ---
+
 ### Læringscirkel 1 (Uge 34-35): Grundlæggende JavaScript
 
 #### **LinkedIn Learning Kurser**
@@ -196,6 +197,7 @@
 #### **Projects**
 * **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
 ---
+
 ## Litteratur for Integration mellem React og WordPress
 
 ### Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
