@@ -27,11 +27,11 @@
 
 **Integration mellem Frontend og Backend🤝🏼**
 
-* [Læringscirkel 5 (Uge 42-43): Integration mellem React (frontend) og WordPress (backend)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-5:-Integration-mellem-React-(frontend)-og-WordPress-(backend)#l%C3%A6ringscirkel-5-integration-mellem-react-frontend-og-wordpress-backend)
+* [Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-5-(Uge-42%E2%80%9044):-Integration-mellem-React-(frontend)-og-WordPress-(backend)#l%C3%A6ringscirkel-5-uge-42-44-integration-mellem-react-frontend-og-wordpress-backend)
 
 **Afsluttende Projekt** 
 
-* [Afsluttende Projekt (Uge 44-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-44-48)
+* [Afsluttende Projekt (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-45-48)
 
 **Litteraturliste**
 
