@@ -4,7 +4,7 @@
 
 - **Viden:** Forstå hvordan man integrerer en React frontend med et headless WordPress CMS backend via REST API'er, når begge systemer kører i separate Docker-containere.
 - **Færdigheder:** Opsæt og kør både frontend (React) og backend (WordPress) i containere, og implementer API-kommunikation mellem de to systemer. Lær at køre, teste, og debugge hele systemet lokalt, inden du deployer det.
-- **Kompetencer:** Byg en fuldt funktionel applikation, hvor frontend henter dynamisk indhold fra backend via API'er. Sikr en smidig integration mellem systemerne og vær klar til deployment på Azure.
+- **Kompetencer:** Byg en fuldt funktionel applikation, hvor frontend henter dynamisk indhold fra backend via API'er. 
 
 **Læringsaktiviteter:**
 
