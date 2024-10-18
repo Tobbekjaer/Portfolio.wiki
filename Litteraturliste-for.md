@@ -207,8 +207,6 @@
 * 
 
 #### **YouTube**
-* [WordPress Tutorial for Beginners](https://www.youtube.com/watch?v=UT3No6nswz8)
-* [Build a solid WordPress dev environment with Docker](https://www.youtube.com/watch?v=kIqWxjDj4IU&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=36&t=610s)
 * [Modern Data Fetching in React (Complete Guide)](https://www.youtube.com/watch?v=MBlZ8Wzkbi4)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&t=598s)
 * [Exploring The Wordpress REST API & React Integration ](https://www.youtube.com/watch?v=fFNXWinbgro)
