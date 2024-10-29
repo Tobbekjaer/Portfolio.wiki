@@ -211,10 +211,14 @@
 * [Modern Data Fetching in React (Complete Guide)](https://www.youtube.com/watch?v=MBlZ8Wzkbi4)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&t=598s)
 * [Exploring The Wordpress REST API & React Integration ](https://www.youtube.com/watch?v=fFNXWinbgro)
+* [WordPress REST API with Postman](https://www.youtube.com/watch?v=GZK1dUhk9PQ)
+* [How to Use WordPress as a Headless CMS](https://www.youtube.com/watch?v=fnK3OBoWmYU&t=158s)
+* [Let's Learn WordPress REST API (Playlist)](https://www.youtube.com/playlist?list=PL3oytveTy2Cc4lam--gEZFjqPyoxM_TLb)
 
 #### **Documentation**
 * [WordPress Documentation](https://developer.wordpress.org/)
 * [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
+* [ACF WP REST API Integration](https://www.advancedcustomfields.com/resources/wp-rest-api-integration/)
 
 #### **Projects**
 * **Museum Moss hjemmeside:** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
