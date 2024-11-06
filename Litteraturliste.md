@@ -197,6 +197,7 @@
 * **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
 ---
 ## Litteratur for Microservices Projekt
+### Læringscirkel 6 (Uge 45-48): Microservices Projekt
 
 #### **Bøger**
 * Microservices Up and Running (PDF)
