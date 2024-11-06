@@ -1,13 +1,13 @@
 ---
 ## Afsluttende Projekt (Uge 45-48)
 
-**Mål**
+### Mål
 
 - **Viden:** Forstå integrationen mellem React og et headless WordPress CMS via REST API samt containerisering af WordPress med Docker Compose.
 - **Færdigheder:** Bygge en dynamisk React-frontend, der konsumerer data fra WordPress endpoints og sikre backend-opsætningen kører problemfrit i Docker.
 - **Kompetencer:** Skabe en effektiv og skalerbar applikation, reflektere over tekniske beslutninger, og navigere problemstillinger med moderne webteknologier.
 
-**Læringsaktiviteter**
+### Læringsaktiviteter
 
 1. **Planlægning:** Udarbejde en klar plan for projektet, der starter med opsætning af WordPress backend og endpoints.
 2. **Backend Opsætning:** Bygge Custom Post Types i WordPress for at skabe relevante API endpoints og køre det hele i Docker med Compose.
@@ -15,7 +15,6 @@
 4. **Optimering & Test:** Forfine Docker-konfigurationen og teste API-kommunikationen for stabil og effektiv performance.
 5. **Dokumentation:** Reflektere over processen, tekniske valg, og hvad jeg har lært om containerisering og datahåndtering.
 
-**Projekt**
+### Projekt
 
 **Museum Moss Hjemmeside:** Bygge den endelige version med en samlet Docker-løsning, hvor React kommunikerer med WordPress via REST API for at vise indholdet dynamisk. Fokuser på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært.
-
