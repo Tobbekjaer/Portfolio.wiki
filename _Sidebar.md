@@ -29,7 +29,9 @@
 
 * [Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-5-(Uge-42%E2%80%9044):-Integration-mellem-React-(frontend)-og-WordPress-(backend)#l%C3%A6ringscirkel-5-uge-42-44-integration-mellem-react-frontend-og-wordpress-backend)
 
-* [Læringscirkel 6 (Uge 45-48): Separat Microservices Projekt]
+**Separat Microservices Projekt**
+
+* [Læringscirkel 6 (Uge 45-48): Microservices Projekt]
 
 **Afsluttende Projekt** 
 
