@@ -196,6 +196,25 @@
 #### **Projects**
 * **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
 ---
+## Litteratur for Microservices Projekt
+
+#### **Bøger**
+* Microservices Up and Running (PDF)
+* Building Microservices Frontends (PDF)
+* Building Event-driven Microservices (PDF)
+* Microservices in Action (PDF)
+
+#### **YouTube**
+* [Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
+* [Mastering Chaos - A Netflix Guide to Microservices](https://www.youtube.com/watch?v=CZ3wIuvmHeM&t=139s)
+* [Microservices Overview](https://www.youtube.com/watch?v=y8OnoxKotPQ)
+* [.NET Microservices – Full Course](https://www.youtube.com/watch?v=DgVjEo3OGBI&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=41&t=1s)
+
+#### Projekter
+* **Microservices Projekt:** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes.
+
+
+---
 
 ## Litteratur for Integration mellem React og WordPress
 
