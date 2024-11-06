@@ -1,15 +1,21 @@
 ---
+## Afsluttende Projekt (Uge 45-48)
 
-# Afsluttende Projekt (Uge 45-48)
+**Mål**
 
-## Mål
-- **Viden:** Kombinere og anvende al tidligere læring i et fuldt integreret slutprojekt.
-- **Færdigheder:** Bygge, optimere og skalere en fuldt fungerende applikation med React frontend og C#-baserede Docker-microservices backend.
-- **Kompetencer:** Demonstrere en dybdegående forståelse af hele udviklingsprocessen fra start til slut, samt de samfundsmæssige aspekter af IT-faget.
+- **Viden:** Forstå integrationen mellem React og et headless WordPress CMS via REST API samt containerisering af WordPress med Docker Compose.
+- **Færdigheder:** Bygge en dynamisk React-frontend, der konsumerer data fra WordPress endpoints og sikre backend-opsætningen kører problemfrit i Docker.
+- **Kompetencer:** Skabe en effektiv og skalerbar applikation, reflektere over tekniske beslutninger, og navigere problemstillinger med moderne webteknologier.
 
-## Læringsaktiviteter
+**Læringsaktiviteter**
 
-- **Planlægning:** Udarbejd en detaljeret projektplan, der indeholder milepæle og konkrete mål.
-- **Projektarbejde:** Byg applikationen i sprint-lignende iterationer, der hver især fokuserer på bestemte aspekter af applikationen.
-- **Eksperiment:** Implementer avancerede features såsom brugerautentifikation, real-time opdateringer eller machine learning integration.
-- **Dokumentation:** Skriv en detaljeret rapport om hele udviklingsprocessen, inklusiv tekniske valg, udfordringer og løsninger. Inkluder også en refleksion over de samfundsmæssige aspekter af projektet.
+1. **Planlægning:** Udarbejde en klar plan for projektet, der starter med opsætning af WordPress backend og endpoints.
+2. **Backend Opsætning:** Bygge Custom Post Types i WordPress for at skabe relevante API endpoints og køre det hele i Docker med Compose.
+3. **Frontend Udvikling:** Designe en React-frontend fra bunden, der henter og håndterer data dynamisk fra WordPress.
+4. **Optimering & Test:** Forfine Docker-konfigurationen og teste API-kommunikationen for stabil og effektiv performance.
+5. **Dokumentation:** Reflektere over processen, tekniske valg, og hvad jeg har lært om containerisering og datahåndtering.
+
+**Projekt**
+
+**Museum Moss Hjemmeside:** Bygge den endelige version med en samlet Docker-løsning, hvor React kommunikerer med WordPress via REST API for at vise indholdet dynamisk. Fokuser på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært.
+
