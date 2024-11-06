@@ -210,9 +210,13 @@
 * [Microservices Overview](https://www.youtube.com/watch?v=y8OnoxKotPQ)
 * [.NET Microservices – Full Course](https://www.youtube.com/watch?v=DgVjEo3OGBI&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=41&t=1s)
 
+#### **Værktøjer**
+* Docker Desktop (Container Ochestration og Kubernetes)
+* Postman (Test af REST API Endpoints)
+* Azure Data Studio (SQL Database)
+
 #### Projekter
 * **Microservices Projekt:** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes.
-
 
 ---
 
