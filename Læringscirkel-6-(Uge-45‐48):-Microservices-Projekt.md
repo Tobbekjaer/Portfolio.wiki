@@ -1,7 +1,5 @@
 ### Læringscirkel 6 (Uge 45-48): Microservices Projekt
 
-# Læringscirkel 6 (Uge 45-48): Microservices Projekt
-
 **Mål**
 
 - **Viden:** Få en dyb forståelse af microservices-arkitektur, designprincipper, og hvordan microservices kan implementeres med .NET.
