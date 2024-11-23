@@ -194,29 +194,6 @@
 
 #### **Projects**
 * **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
----
-## Litteratur for Microservices Projekt
-### Læringscirkel 6 (Uge 45-48): Microservices Projekt
-
-#### **Bøger**
-* Microservices Up and Running (PDF)
-* Building Microservices Frontends (PDF)
-* Building Event-driven Microservices (PDF)
-* Microservices in Action (PDF)
-
-#### **YouTube**
-* [Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
-* [Mastering Chaos - A Netflix Guide to Microservices](https://www.youtube.com/watch?v=CZ3wIuvmHeM&t=139s)
-* [Microservices Overview](https://www.youtube.com/watch?v=y8OnoxKotPQ)
-* [.NET Microservices – Full Course](https://www.youtube.com/watch?v=DgVjEo3OGBI&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=41&t=1s)
-
-#### **Værktøjer**
-* Docker Desktop (Container Ochestration og Kubernetes)
-* Postman (Test af REST API Endpoints)
-* Azure Data Studio (SQL Database)
-
-#### Projekter
-* **Microservices Projekt:** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes.
 
 ---
 
@@ -243,3 +220,30 @@
 #### **Projects**
 * **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
 * **Museum Moss hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)):** Endelig React-bygget hjemmeside til Museum Moss, der kommunikerer med et headless Wordpress CMS (som hostes i Azure) via REST API Endpoints, som vi selv har lavet. Jeg har fokuseret på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært og stemmer overens med de krav vi har fået fra virksomheden.
+
+---
+
+## Litteratur for Microservices Projekt
+### Læringscirkel 6 (Uge 45-48): Microservices Projekt
+
+#### **Bøger**
+* Microservices Up and Running (PDF)
+* Building Microservices Frontends (PDF)
+* Building Event-driven Microservices (PDF)
+* Microservices in Action (PDF)
+
+#### **YouTube**
+* [Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
+* [Mastering Chaos - A Netflix Guide to Microservices](https://www.youtube.com/watch?v=CZ3wIuvmHeM&t=139s)
+* [Microservices Overview](https://www.youtube.com/watch?v=y8OnoxKotPQ)
+* [.NET Microservices – Full Course](https://www.youtube.com/watch?v=DgVjEo3OGBI&list=PLPvtsxCxNfK9fHIFbCxnKIAd4fqNASKib&index=41&t=1s)
+
+#### **Værktøjer**
+* Docker Desktop (Container Ochestration og Kubernetes)
+* Postman (Test af REST API Endpoints)
+* Azure Data Studio (SQL Database)
+
+#### Projekter
+* **Microservices Projekt:** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes.
+
+---
