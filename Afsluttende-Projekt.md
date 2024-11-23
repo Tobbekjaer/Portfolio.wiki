@@ -17,4 +17,4 @@
 
 ### Projekt
 
-**Museum Moss Hjemmeside:** Bygge den endelige version med en samlet Docker-løsning, hvor React kommunikerer med WordPress via REST API for at vise indholdet dynamisk. Fokuser på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært.
+**Museum Moss Hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)):** Bygge den endelige version med en samlet Docker-løsning, hvor React kommunikerer med WordPress via REST API for at vise indholdet dynamisk. Fokuser på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært.
