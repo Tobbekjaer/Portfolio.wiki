@@ -22,7 +22,7 @@
 
 **Projekter:**
 
-- **Museum Moss hjemmeside:** Integrér React med WordPress som headless CMS via REST API og brug den samlede Docker Compose-konfiguration til at containerisere hele udviklingsmiljøet.
+- **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integrér React med WordPress som headless CMS via REST API og brug den samlede Docker Compose-konfiguration til at containerisere hele udviklingsmiljøet.
 
 ### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend):
 
