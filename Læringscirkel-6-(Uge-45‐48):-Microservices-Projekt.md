@@ -17,7 +17,7 @@
 **Projekter**
 
 1. **Microservices i .NET (bog):** Fokus på designprincipper og arkitektoniske overvejelser.
-2. **.NET Microservices Full Course (YouTube):** Implementér en microservices-løsning med følgende komponenter:
+2. **[Microservices Demo Project](https://github.com/Tobbekjaer/Microservices-Demo-Project)** Implementér en microservices-løsning med følgende komponenter:
    - Byg to .NET microservices (Platform Service og Commands Service).
    - Arbejd med dedikerede persistence-lag til hver service.
    - Brug API Gateway til at route requests.
@@ -25,4 +25,4 @@
    - Opsæt asynkron kommunikation via Event Bus (RabbitMQ).
 
 ## Refleksion
-Jeg indså, at vores projekt ikke ville drage fordel af en microservices-arkitektur, så jeg valgte at køre et sideløbende projekt for at udforske området. Jeg ser frem til at styrke mine kompetencer og lære, hvordan microservices kan designes og implementeres effektivt, samtidig med at jeg udfordrer mig selv teknologisk.
+Jeg indså, at vores projekt ikke ville drage fordel af en microservices-arkitektur, så jeg valgte at køre et sideløbende projekt for at udforske området. Denne læringscirkel har virkelig styrket mine kompetencer og lært mig, hvordan microservices kan designes og implementeres effektivt, samtidig med at jeg udfordrer mig selv teknologisk. Jeg har fået en god forståelse for arkitektur-opbygningen, fordele og ulemper ved, at hver service har deres eget persistenslag samt forskellen på synkron og asynkron kommunikation mellem services. Jeg er glad for, at jeg tog beslutningen om at arbejde selvstændigt med microservices sideløbende på vores semesterprojekt - mit læringsudbytte har været markant højere på den måde. Der er lang vej endnu, men det har været et utroligt læringsrigt emne, at beskæftige sig med på 4. semester. 
