@@ -29,15 +29,20 @@
 
 * [Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-5-(Uge-42%E2%80%9044):-Integration-mellem-React-(frontend)-og-WordPress-(backend)#l%C3%A6ringscirkel-5-uge-42-44-integration-mellem-react-frontend-og-wordpress-backend)
 
-**Separat Microservices Projekt**
+**Separat Microservices Projekt🛜**
 
 * [Læringscirkel 6 (Uge 45-48): Microservices Projekt](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-6-(Uge-45%E2%80%9048):-Microservices-Projekt#l%C3%A6ringscirkel-6-uge-45-48-microservices-projekt)
 
-**Afsluttende Projekt** 
+**Afsluttende Projekt🎨** 
 
 * [Afsluttende Projekt (React) (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-45-48)
 
-**Litteraturliste**
+**Evaluering af læringsmål**
+
+* [Evaluering og refleksion af Webudvikling i React](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#evaluering-og-refleksion-af-webudvikling-i-react)
+* [Evaluering og refleksion Microservices og Docker](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#evaluering-og-refleksion-microservices-og-docker)
+
+**Litteraturliste📖**
 
 * [Litteratur for Webudvikling](https://github.com/Tobbekjaer/Portfolio/wiki/Litteraturliste#litteratur-for-webudvikling-med-javascript-og-react)
 * [Litteratur for Microservices og Docker](https://github.com/Tobbekjaer/Portfolio/wiki/Litteraturliste#litteratur-for-microservices-og-docker)
