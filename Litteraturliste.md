@@ -70,7 +70,6 @@
 ---
 ### Læringscirkel 4 (Uge 40-41): React og Integration med Eksterne Services
 
-
 #### **LinkedIn Learning Kurser**
 * [ React: Software Architecture](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-software-architecture%3Ftrk%3Dshare_ent_url%26shareId%3DgmglVP%252B%252FShOZC1G5bon9rQ%253D%253D)
 * [React: Design Patterns](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Freact-design-patterns%3Ftrk%3Dshare_ent_url%26shareId%3Dcba5gsP9SBOx%252BLYYiKFMgg%253D%253D)
