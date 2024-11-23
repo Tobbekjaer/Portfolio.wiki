@@ -7,7 +7,7 @@
 
 
 
-## Evaluering og refleksion: Microservices og Docker
+## Evaluering og refleksion af Microservices og Docker
 
 Dette semester har givet mig et dybere indblik i moderne backend-teknologier, herunder Microservices og Docker. Ved at reflektere over læringscirklerne kan jeg konkludere, at jeg har gjort markante fremskridt, ikke kun i teknisk kunnen, men også i min forståelse af, hvordan jeg bedst tilegner mig ny viden og bygger på eksisterende færdigheder. Denne rejse har tydeligt demonstreret sammenhængen mellem de kortsigtede læringsmål og de generelle læringsmål for semesteret.
 
