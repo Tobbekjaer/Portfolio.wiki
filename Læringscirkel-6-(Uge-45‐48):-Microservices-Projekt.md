@@ -24,5 +24,5 @@
    - Implementér synkron kommunikation (HTTP & gRPC).
    - Opsæt asynkron kommunikation via Event Bus (RabbitMQ).
 
-## Refleksion
+## Evaluering af Læringscirkel 6: Microservices Projekt
 Jeg indså, at vores projekt ikke ville drage fordel af en microservices-arkitektur, så jeg valgte at køre et sideløbende projekt for at udforske området. Denne læringscirkel har virkelig styrket mine kompetencer og lært mig, hvordan microservices kan designes og implementeres effektivt, samtidig med at jeg udfordrer mig selv teknologisk. Jeg har fået en god forståelse for arkitektur-opbygningen, fordele og ulemper ved, at hver service har deres eget persistenslag samt forskellen på synkron og asynkron kommunikation mellem services. Jeg er glad for, at jeg tog beslutningen om at arbejde selvstændigt med microservices sideløbende på vores semesterprojekt - mit læringsudbytte har været markant højere på den måde. Der er lang vej endnu, men det har været et utroligt læringsrigt emne, at beskæftige sig med på 4. semester. 
