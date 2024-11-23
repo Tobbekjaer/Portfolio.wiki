@@ -243,4 +243,4 @@
 
 #### **Projects**
 * **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
-* **Museum Moss hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)): Endelig React-bygget hjemmeside til Museum Moss, der kommunikerer med et headless Wordpress CMS (som hostes i Azure) via REST API Endpoints, som vi selv har lavet.
+* **Museum Moss hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)):** Endelig React-bygget hjemmeside til Museum Moss, der kommunikerer med et headless Wordpress CMS (som hostes i Azure) via REST API Endpoints, som vi selv har lavet.
