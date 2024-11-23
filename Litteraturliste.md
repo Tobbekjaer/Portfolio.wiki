@@ -244,6 +244,6 @@
 * Azure Data Studio (SQL Database)
 
 #### Projekter
-* **Microservices Projekt:** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes.
+* **Microservices Projekt ([Microservices Demo Project](https://github.com/Tobbekjaer/Microservices-Demo-Project)):** Byg en Platform Service og en Commands Service, der fungerer som microservices, med fokus på både synkron (HTTP & gRPC) og asynkron kommunikation (RabbitMQ) samt deployment til Kubernetes, hvor hver service har deres egen database. 
 
 ---
