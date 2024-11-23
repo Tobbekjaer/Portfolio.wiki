@@ -16,5 +16,4 @@
 5. **Dokumentation:** Reflektere over processen, tekniske valg, og hvad jeg har lært om containerisering og datahåndtering.
 
 ### Projekt
-
-**Museum Moss Hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)):** Bygge den endelige version med en samlet Docker-løsning, hvor React kommunikerer med WordPress via REST API for at vise indholdet dynamisk. Fokuser på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært.
+* **Museum Moss hjemmeside ([MOSS Website](https://github.com/Team-13-UCL/MOSS-Website)):** Endelig React-bygget hjemmeside til Museum Moss, der kommunikerer med et headless Wordpress CMS (som hostes i Azure) via REST API Endpoints, som vi selv har lavet. Jeg har fokuseret på at skabe en brugervenlig, effektiv, og vedligeholdelsesvenlig applikation, der demonstrerer min forståelse af de teknologier, jeg har lært og stemmer overens med de krav vi har fået fra virksomheden.
