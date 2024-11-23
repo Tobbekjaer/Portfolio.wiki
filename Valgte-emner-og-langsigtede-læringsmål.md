@@ -49,10 +49,10 @@ Forstå og mestre konceptet med Microservices arkitektur og dens fordele i forho
 Bliv dygtig til at designe, implementere og deployere Microservices ved hjælp af C# og Docker, herunder at bygge og styre Docker-containere samt orkestrere dem med Docker Compose.
 
 **Kompetencer:**  
-Demonstrer evnen til at bygge en skalerbar og robust backend-løsning, der består af flere Microservices, som kan tilgås via et Swagger-dokumenteret API. Integrationen mellem frontend og backend skal også kunne demonstreres i et samlet projekt.
+Demonstrer evnen til at bygge en skalerbar og robust backend-løsning, der består af flere Microservices, som kan tilgås via et API (Postman). Integrationen mellem frontend og backend skal også kunne demonstreres i et samlet projekt.
 
 **SMART-mål:**  
-- **Specific:** Design og implementer en Microservices-arkitektur med C# og Docker, som kan skaleres og tilgås via et Swagger-dokumenteret API.
+- **Specific:** Design og implementer en Microservices-arkitektur med C# og Docker, som kan skaleres og tilgås via et API (Postman).
 - **Measurable:** Skab mindst to Microservices-baserede applikationer, hvor hver service er containerized og deployerbar.
 - **Achievable:** Brug Docker til at sikre en let deployment-proces og arbejd iterativt med kodeoptimering og skalering.
 - **Realistic:** Anvend dokumenterede metoder og best practices for at sikre, at alle services fungerer korrekt og kan skaleres.
