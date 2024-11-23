@@ -37,7 +37,7 @@
 
 * [Afsluttende Projekt (React) (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-45-48)
 
-**Evaluering af læringsmål**
+**Evaluering af læringsmål🧐**
 
 * [Evaluering og refleksion af Webudvikling i React](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#evaluering-og-refleksion-af-webudvikling-i-react)
 * [Evaluering og refleksion Microservices og Docker](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#evaluering-og-refleksion-microservices-og-docker)
