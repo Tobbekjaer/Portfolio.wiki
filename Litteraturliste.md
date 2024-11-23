@@ -228,9 +228,6 @@
 #### **LinkedIn Learning Kurser**
 * [WordPress: REST API RESTful WordPress through an API](https://www.linkedin.com/learning-login/share?account=57075649&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fwordpress-rest-api-2%3Ftrk%3Dshare_ent_url%26shareId%3D1PmM5raRTDSJW8960i6eoA%253D%253D)
 
-#### **Articles**
-* 
-
 #### **YouTube**
 * [Modern Data Fetching in React (Complete Guide)](https://www.youtube.com/watch?v=MBlZ8Wzkbi4)
 * [Quick Wordpress Setup With Docker](https://www.youtube.com/watch?v=pYhLEV-sRpY&t=598s)
@@ -245,4 +242,4 @@
 * [ACF WP REST API Integration](https://www.advancedcustomfields.com/resources/wp-rest-api-integration/)
 
 #### **Projects**
-* **Museum Moss hjemmeside:** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
+* **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
