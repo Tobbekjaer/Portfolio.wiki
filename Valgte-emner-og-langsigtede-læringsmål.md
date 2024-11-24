@@ -28,7 +28,7 @@ Valget af Microservices og Docker som backend-specialisering er baseret på beho
 Opnå en dyb forståelse af JavaScript som programmeringssprog samt dets anvendelse i udviklingen af moderne webapplikationer med React.
 
 **Færdigheder:**  
-Bliv i stand til at udvikle komplekse, responsive og brugerfokuserede webapplikationer ved hjælp af React og JavaScript. Dette inkluderer kompetencer i state management (f.eks. med Redux), komponent-baseret arkitektur, og integration af RESTful API’er.
+Bliv i stand til at udvikle komplekse, responsive og brugerfokuserede webapplikationer ved hjælp af React og JavaScript. Dette inkluderer kompetencer i state management, komponent-baseret arkitektur, og integration af RESTful API’er.
 
 **Kompetencer:**  
 Være i stand til at designe, implementere og optimere en komplet frontend-applikation, der er både performant og vedligeholdelsesvenlig. Denne kompetence skal demonstreres ved at bygge en fuldt funktionel frontend-applikation, der interagerer med en backend-tjeneste.
