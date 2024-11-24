@@ -23,7 +23,7 @@ Dette semester har givet mig en dybere indsigt i moderne frontend-teknologier, i
 
 Gennem arbejdet med React og dets værktøjer har jeg opnået en solid forståelse af komponentbaseret udvikling, tilstandshåndtering og effektiv API-integration. For eksempel har *Museum Moss*-projektet vist mig, hvordan man strukturerer en applikation ved hjælp af "Thinking in React"-princippet. Jeg har lært at bygge single-page applications (SPAs) ved at bruge genanvendelige komponenter, React Router til navigation, og React Query til at optimere kommunikationen med REST API'et.
 
-Derudover har vi implementeret **Tailwind CSS** som styling framework. Valget blev truffet for at sikre en ensartet og struktureret tilgang til designet, samtidig med at vi kunne fokusere vores tid og ressourcer på selve udviklingen i React.
+Derudover har vi implementeret Tailwind CSS som styling framework. Valget blev truffet for at sikre en ensartet og struktureret tilgang til designet, samtidig med at vi kunne fokusere vores tid og ressourcer på selve udviklingen i React.
 
 **Refleksion**: Arbejdet har tydeligt vist, hvordan viden om React og tilhørende værktøjer kan kombineres for at skabe en dynamisk og responsiv webapplikation. En udfordring har dog været at dykke dybere ned i de mere komplekse aspekter af React, såsom performanceoptimering og test af React-komponenter, hvilket jeg gerne vil fokusere mere på fremadrettet.
 
