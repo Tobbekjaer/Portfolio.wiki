@@ -216,6 +216,7 @@
 * [WordPress Documentation](https://developer.wordpress.org/)
 * [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
 * [ACF WP REST API Integration](https://www.advancedcustomfields.com/resources/wp-rest-api-integration/)
+* [Azure App Service with WordPress](https://learn.microsoft.com/en-us/azure/app-service/quickstart-wordpress)
 
 #### **Projects**
 * **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integration med en stand-alone React Applikation og kommunikation med et headless WordPress CMS som backend via WordPress REST API. 
