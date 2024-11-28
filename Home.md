@@ -2,7 +2,7 @@
 
 ## Velkommen til 4. semester på Datamatikerstudiet ved UCL!
 
-Jeg vil beskæftige mig med Webudvikling med fokus på JavaScript og React samt Microservices og Docker.
+Jeg vil beskæftige mig med Webudvikling i React samt Microservices og Docker.
 
 ### Generelle læringsmål for 4. semester
 
@@ -22,6 +22,4 @@ Jeg vil beskæftige mig med Webudvikling med fokus på JavaScript og React samt 
 
 * Selvstændigt sætte sig ind i nye emner inden for fagområdets teori og/eller praksis
 * Perspektivere og relatere det/de valgte emner i forhold til uddannelsens øvrige emneområder
-
-
 
