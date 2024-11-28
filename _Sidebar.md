@@ -23,6 +23,7 @@
 * [Læringscirkel 2 (Uge 36-37): Grundlæggende Microservices i C#](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-2-uge-36-37-grundl%C3%A6ggende-microservices-i-c)
 * [Læringscirkel 3 (Uge 38-39): Docker Compose og Servicekommunikation med C#](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-3-uge-38-39-docker-compose-og-servicekommunikation-med-c)
 * [Læringscirkel 4 (Uge 40-41): Udviklingsmiljø i Docker og Headless CMS](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-4-uge-40-41-udviklingsmilj%C3%B8-i-docker-og-headless-cms)
+* [Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringsplan-for-Microservices-og-Docker#l%C3%A6ringscirkel-5-uge-42-44-integration-mellem-react-frontend-og-wordpress-backend)
 
 **Afsluttende Projekt i Microservices🛜**
 
