@@ -198,6 +198,7 @@
 ---
 
 ## Litteratur for Integration mellem React og WordPress
+Litteratur for denne læringscirkel gælder for både React og Docker.
 
 ### Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
 
