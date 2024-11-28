@@ -19,7 +19,7 @@
 - [My Docker Demo App](https://github.com/Tobbekjaer/my-docker-demo-app): En simpel bruger-profil app bygget med JavaScript, Node.js som backend med mongo-express til database interface og mongodb til persistens. Alle komponenter er docker-baseret.  
 
 ### Evaluering af Læringscirkel 1: Introduktion til Docker
-Jeg har fået godt styr på Docker og hvordan containerteknologi fungerer. Jeg har lavet nogle simple projekter, hvor jeg har kørt C#- og JS-applikationer i Docker-containere. Det var fedt at se, hvordan man kan orkestrere flere containere sammen med Docker Compose. Denne læringscirkel har givet mig et godt udgangspunkt for at arbejde videre med Microservices og Docker i mere komplekse scenarier.
+Jeg har fået godt styr på Docker og hvordan container-teknologi fungerer. Jeg har lavet nogle simple projekter, hvor jeg har kørt C#- og JS-applikationer i Docker-containere. Det var fedt at se, hvordan man kan orkestrere flere containere samtidig. Denne læringscirkel har givet mig et godt udgangspunkt for at arbejde videre med Microservices og Docker i mere komplekse scenarier.
 
 ---
 
@@ -60,7 +60,7 @@ I denne læringscirkel har jeg virkelig fået en fornemmelse af, hvad microservi
 
 ### Evaluering af Læringscirkel 3: Docker Compose og Servicekommunikation med C#
 Denne læringscirkel har givet mig bedre styr på, hvordan man orkestrerer microservices med Docker Compose, og hvordan de kan kommunikere via REST API'er i C#. Jeg har virkelig fået øjnene op for, hvordan Docker og Microservices hænger sammen i forhold til hyppige udrulninger.
-Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger en React-webapp. Jeg overvejer at køre både applikationen og WordPress-backenden i Docker, og måske hoste med Azure. Det bliver godt at afprøve mine nye færdigheder i et konkret projekt!
+Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger en React Webapp. Jeg overvejer at køre både applikationen og WordPress-backenden i Docker, og måske hoste med Azure - men jeg må se hvilken løsning, der giver bedst mening. Det bliver godt at afprøve mine nye færdigheder i et konkret projekt!
 
 ---
 ## Læringscirkel 4 (Uge 40-41): Udviklingsmiljø i Docker og Headless CMS
@@ -76,11 +76,11 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 - **WordPress REST API:** Undersøg, hvordan WordPress REST API fungerer, samt hvilke muligheder det giver udviklere til at hente og manipulere data via standardprotokoller som JSON.
 
 ### Projekter:
-- **Museum Moss hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
+- **Museum Moss Test hjemmeside:** Jeg har opsat Docker til at køre WordPress som backend og har undersøgt mulighederne med WordPress REST API for vores projekt. Frontend integrationen med React kommer i næste læringscirkel.
 - **REST API Undersøgelse:** Jeg har kigget nærmere på WordPress REST API og set, hvordan det giver os fleksibilitet til at hente data og vise det i en fremtidig React-frontend.
 
 ### Evaluering af Læringscirkel 4: Udviklingsmiljø i Docker og Headless CMS:
-I denne læringscirkel har jeg lært, hvordan et headless CMS kan skabe en fleksibel løsning, hvor backend og frontend er frakoblet. Selvom jeg ikke har integreret React endnu, har jeg forstået mulighederne og fordelene ved at bruge WordPress REST API til at kommunikere med frontend. Jeg vil fortsat arbejde videre med Docker-opsætningen for at sikre et stabilt udviklingsmiljø, og jeg ser frem til at arbejde videre med integrationen af dette i næste læringscirkel.
+I denne læringscirkel har jeg lært, hvordan et headless CMS kan skabe en fleksibel løsning, hvor backend og frontend er "decoupled". Selvom jeg ikke har integreret React endnu, har jeg forstået mulighederne og fordelene ved at bruge WordPress REST API til at kommunikere med frontend. Jeg vil fortsat arbejde videre med Docker-opsætningen for at sikre et stabilt udviklingsmiljø, og jeg ser frem til at arbejde videre med integrationen af dette i næste læringscirkel.
 
 ---
 
@@ -102,7 +102,5 @@ Denne læringscirkel gælder for både React og Docker.
 
 ### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend):
 I denne læringscirkel har jeg arbejdet på at udvikle en samlet Docker Compose-fil for både frontend og backend. Jeg har også brugt Postman til at forstå og navigere i responsdata fra WordPress REST API, hvilket er afgørende for at implementere effektiv API-kommunikation i min React-app. Det har været virkelig lærerigt at arbejde med to applikationer, som er adskildt fra hinanden, men kommunikerer via API Endpoints, som jeg selv har sat op. Det bliver brugbar læring, når vi snart skal bygge en ny hjemmeside til Museum Moss.
-
-
 
 ---
