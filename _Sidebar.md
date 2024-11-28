@@ -33,6 +33,9 @@
 
 * [Museum Moss Website i React (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-45-48)
 
+**Evaluering af læringsmål🧐**
+* [Evaluering af 4. semester](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#generel-evaluering-og-refleksion-af-4-semester)
+
 **Litteraturliste📖**
 
 * [Litteratur for Webudvikling](https://github.com/Tobbekjaer/Portfolio/wiki/Litteraturliste#litteratur-for-webudvikling-med-javascript-og-react)
