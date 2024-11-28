@@ -2,9 +2,9 @@
 * **Samlet varighed:** 10 uger med specialiseringsemner + 4 uger til slutprojekt 
 * **Læringscirkler:** 5 cirkler af 2 uger med specialiseringsemner + 2 cirkler af 2 uger til slutprojekt
 
-## Beskrivelse af specialiseringsemner
+--- 
 
-### React (Frontend Udvikling)
+## React
 
 **Beskrivelse:**  
 React er et populært JavaScript-bibliotek, der bruges til at bygge brugergrænseflader (UI), især enkelt-sides applikationer (SPA). React er kendt for sin effektivitet i håndtering af DOM-manipulationer, hvilket gør udviklingen af responsive og performante brugergrænseflader mere håndterbar.
@@ -12,17 +12,7 @@ React er et populært JavaScript-bibliotek, der bruges til at bygge brugergræns
 **Begrundelse:**  
 Valget af React som frontend-specialisering er motiveret af ønsket om at opnå en stærk forståelse af moderne webudviklingsteknologier. Der er hæj efterspørgsel efter interaktive og brugervenlige webapplikationer er kompetencer inden for JavaScript og React essentielt for at kunne skabe dynamiske, skalerbare og vedligeholdelsesvenlige frontend-løsninger.
 
-### Microservices og Docker (Backend Udvikling med C#)
-
-**Beskrivelse:**  
-Microservices er en softwarearkitektur, hvor applikationer opdeles i små, selvstændige tjenester, der kommunikerer med hinanden. Docker er en platform, der anvender container-teknologi til at køre applikationer isoleret fra hinanden, hvilket letter deployment og skalerbarhed. Kombinationen af C#, Microservices og Docker muliggør udviklingen af fleksible og skalerbare backend-løsninger, der nemt kan tilpasses skiftende krav.
-
-**Begrundelse:**  
-Valget af Microservices og Docker som backend-specialisering er baseret på min interesse for at forstå moderne applikationsarkitektur og deployment-metoder. Microservices arkitekturen giver mulighed for at bygge skalerbare og vedligeholdelsesvenlige applikationer, mens Docker sikrer en effektiv deployment-proces. C# er valgt på grund af dets styrke som et robust backend-sprog.
-
-## Langsigtede Læringsmål
-
-### React
+### Langsigtede Læringsmål
 
 **Viden:**  
 Opnå en dyb forståelse af React (og JavaScript) som programmeringssprog samt dets anvendelse i udviklingen af moderne webapplikationer med React.
@@ -40,7 +30,17 @@ Være i stand til at designe, implementere og optimere en komplet frontend-appli
 - **Realistic:** Projekterne skal bygges med en realistisk tidsplan, hvor hver læringscirkel indeholder mindst et projekt.
 - **Timely:** Have en fuldt funktionel React-applikation færdig inden semesterets afslutning.
 
-### Microservices og Docker
+---
+
+## Microservices og Docker
+
+**Beskrivelse:**  
+Microservices er en softwarearkitektur, hvor applikationer opdeles i små, selvstændige tjenester, der kommunikerer med hinanden. Docker er en platform, der anvender container-teknologi til at køre applikationer isoleret fra hinanden, hvilket letter deployment og skalerbarhed. Kombinationen af C#, Microservices og Docker muliggør udviklingen af fleksible og skalerbare backend-løsninger, der nemt kan tilpasses skiftende krav.
+
+**Begrundelse:**  
+Valget af Microservices og Docker som backend-specialisering er baseret på min interesse for at forstå moderne applikationsarkitektur og deployment-metoder. Microservices arkitekturen giver mulighed for at bygge skalerbare og vedligeholdelsesvenlige applikationer, mens Docker sikrer en effektiv deployment-proces. C# er valgt på grund af dets styrke som et robust backend-sprog.
+
+### Langsigtede Læringsmål
 
 **Viden:**  
 Forstå konceptet med Microservices arkitektur og dens fordele i forhold til monolitiske applikationer, samt hvordan Docker kan anvendes til at containerize og skalere applikationer.
