@@ -6,10 +6,10 @@
 
 ## React
 
-**Beskrivelse:**  
+**Beskrivelse af specialiseringsemne:**  
 React er et populært JavaScript-bibliotek, der bruges til at bygge brugergrænseflader (UI), især enkelt-sides applikationer (SPA). React er kendt for sin effektivitet i håndtering af DOM-manipulationer, hvilket gør udviklingen af responsive og performante brugergrænseflader mere håndterbar.
 
-**Begrundelse:**  
+**Begrundelse af specialiseringsemne:**  
 Valget af React som frontend-specialisering er motiveret af ønsket om at opnå en stærk forståelse af moderne webudviklingsteknologier. Der er hæj efterspørgsel efter interaktive og brugervenlige webapplikationer er kompetencer inden for JavaScript og React essentielt for at kunne skabe dynamiske, skalerbare og vedligeholdelsesvenlige frontend-løsninger.
 
 ### Langsigtede Læringsmål
@@ -34,10 +34,10 @@ Være i stand til at designe, implementere og optimere en komplet frontend-appli
 
 ## Microservices og Docker
 
-**Beskrivelse:**  
+**Beskrivelse af specialiseringsemne:**  
 Microservices er en softwarearkitektur, hvor applikationer opdeles i små, selvstændige tjenester, der kommunikerer med hinanden. Docker er en platform, der anvender container-teknologi til at køre applikationer isoleret fra hinanden, hvilket letter deployment og skalerbarhed. Kombinationen af C#, Microservices og Docker muliggør udviklingen af fleksible og skalerbare backend-løsninger, der nemt kan tilpasses skiftende krav.
 
-**Begrundelse:**  
+**Begrundelse af specialiseringsemne:**  
 Valget af Microservices og Docker som backend-specialisering er baseret på min interesse for at forstå moderne applikationsarkitektur og deployment-metoder. Microservices arkitekturen giver mulighed for at bygge skalerbare og vedligeholdelsesvenlige applikationer, mens Docker sikrer en effektiv deployment-proces. C# er valgt på grund af dets styrke som et robust backend-sprog.
 
 ### Langsigtede Læringsmål
