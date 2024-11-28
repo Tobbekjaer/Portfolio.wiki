@@ -1,4 +1,4 @@
-# Læringsplan for JavaScript og React
+# Læringsplan for React
 
 ## Læringscirkel 1 (Uge 34-35): Grundlæggende JavaScript
 
@@ -14,7 +14,7 @@
 ### Projekter
 * [Passenger Counter App](https://mellifluous-axolotl-e5d2b1.netlify.app/): En app til at tælle, hvor mange passagerer, der stiger på toget om morgenen bygget med HTML, CSS og JavaScript!
 * [Black Jack Game](https://tobys-black-jack-games.netlify.app/): Et sjovt Black Jack spil bygget med HTML, CSS og JavaScript!
-* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension): Et brugbart værktøj til at gemme vigtige faner og browservinder. Bygget med HTML, CSS, JavaScript og LocalStorage.
+* [Lead Tracker Chrome Extension](https://github.com/Tobbekjaer/Lead-Tracker-Chrome-Extension): En Chrome-extension til at gemme vigtige faner og browservinder. Bygget med HTML, CSS, JavaScript og LocalStorage.
 
 ### Evaluering af Læringscirkel 1: Grundlæggende JavaScript
 I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som syntax, loops, funktioner osv. Projekter som Passenger Counter App og Black Jack Game har virkelig hjulpet mig med at forstå, hvordan man manipulerer DOM’en og interagerer med HTML. Jeg føler mig nu klar til at tage fat på mere avancerede emner i JavaScript og React, som bygger videre på de langsigtede mål.
@@ -39,7 +39,7 @@ I denne læringscirkel har jeg fået styr på de basale ting i JavaScript som sy
 * [Meme Generator](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En Interaktiv React App til at generere sjove memes af billeder hentet fra et eksternt API. App'en bygger på Event Listeners, State, Conditional Rendering, Forms og Side Effects. 
 
 ### Evaluering af Læringscirkel 2: Introduktion til React
-I denne læringscirkel har jeg fået styr på React’s grundprincipper som komponentbaseret arkitektur og JSX. Jeg har arbejdet med at udvikle simple, interaktive komponenter og har opnået erfaring med mere avancerede principper som state management og props. Jeg har ikke nået helt så meget, som jeg gerne ville, fordi der har været mange nye begreber og koncepter, som jeg har forsøgt at gøre til færdigheder og kompetencer. Selvom der har været mange nye koncepter at lære føjer jeg mig bedre rustet til at udvikle komplekse webapplikationer. Denne cirkel har effektivt bygget videre på mine JavaScript-færdigheder og forberedt mig på at arbejde med avancerede React-funktioner i de næste læringsmål.
+I denne læringscirkel har jeg fået styr på React’s grundprincipper som komponentbaseret arkitektur og JSX. Jeg udviklet et par simple, interaktive komponenter og har opnået erfaring med mere avancerede principper som state management og props. Jeg har ikke nået helt så meget, som jeg gerne ville, fordi der har været mange nye begreber og koncepter, som jeg har ekstra på at forstå. Denne cirkel har effektivt bygget videre på mine JavaScript-færdigheder og forberedt mig på at arbejde med avancerede React-emner i de kommende læringscirkler.
 
 ---
 
@@ -63,32 +63,47 @@ I denne læringscirkel har jeg fået styr på React’s grundprincipper som komp
 - [React Router App](https://github.com/Tobbekjaer/React-Projects/blob/main/README.md): En simpel applikation bygget til at arbejde med navigation i en React applikation med React Router. 
 
 ### Evaluering af Læringscirkel 3: Avanceret React
-I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state management og React Router. Det har været spændende at arbejde med mere komplekse datahåndteringer og komponenthierarkier. Selvom jeg følte, at jeg er gået lidt i stå i forhold til praktisk anvendelse, ser jeg frem til at anvende mine færdigheder i en projektrelateret sammenhæng. Vi skal bygge en React-baseret hjemmeside for Museum Moss, som integrerer med et headless WordPress CMS via API. Dette vil være en fantastisk mulighed for at designe, udvikle og optimere en fuld frontend-applikation.
+I denne læringscirkel har jeg fået en dybere forståelse af React Hooks, state management og React Router. Det har været spændende at arbejde med mere komplekse datahåndteringer og komponenthierarkier. Jeg ser rigtig meget frem til at anvende mine færdigheder i en projektrelateret sammenhæng. Vi skal bygge en React-baseret hjemmeside for Museum Moss, som integrerer med et headless WordPress CMS via WP REST API. Dette vil være en fantastisk mulighed for at designe, udvikle og optimere en fuld frontend-applikation.
 
 ---
 
 ## Læringscirkel 4 (Uge 40-41): Byg en React Website fra Scratch
 
-## Mål:
-
+### Mål
 - **Viden:** Få erfaring med at designe og strukturere en React-applikation fra bunden, med fokus på at anvende best practices for single-page applications (SPA). Forstå, hvordan man integrerer eksterne API’er, som et headless WordPress CMS.
 - **Færdigheder:** Skab en frontend-applikation i React, hvor layout og navigation simuleres. Udvikl et minimal viable produkt (MVP) til det 4. semester projekt for Museum Moss.
 - **Kompetencer:** Arbejd med designfasen i en React-applikation. Anvend viden om layout og navigation til at præsentere en prototype, der adresserer de forskellige behov for Vildmose Museet og Dorf Møllegård.
 
-## Læringsaktiviteter:
-
+### Læringsaktiviteter
 - **React dokumentation og best practices:** Gennemgå React-dokumentation, særligt for komponentbaseret design og dataflow. Lær at tænke i React og strukturer projektet ved at skabe genanvendelige komponenter.
 - **Step-by-Step Guide:** Udvikl din egen guide, der dokumenterer designprocessen trin for trin, baseret på "Thinking in React"-princippet.
 - **Opstart af Museumsprojektet:** Start projektet ved at mødes med Museum Moss og diskutere kravene til hjemmesiden. Simuler layout og navigation for Vildmose Museet og Dorf Møllegård.
 - **Hooks og State Management:** Lær at bruge React Hooks som `useEffect` og `useState` til at håndtere API-kald og dynamisk data.
 
-## Projekter:
-
+### Projekter
 - **Museum Moss hjemmeside:** Design frontend til Museum Moss’ nye hjemmeside, hvor du simulerer layout og navigation. Fremvis et minimal viable produkt (MVP) som et første skridt i projektet.
 - **[Step-by-Step design guide.pdf](https://github.com/user-attachments/files/17356547/Thinking.in.React.A.Step-by-Step.Guide.pdf):** Opret din egen guide baseret på principperne fra "Thinking in React", der hjælper med at designe hjemmesiden.
 
-## Evaluering af Læringscirkel 4: Byg en React Website fra Scratch
-
+### Evaluering af Læringscirkel 4: Byg en React Website fra Scratch
 Denne læringscirkel har fokuseret på at designe en React-applikation fra bunden. Jeg har dykket ned i, hvordan man strukturerer komponenter, planlægger dataflow og opbygger en applikation med genanvendelige komponenter. Jeg har lavet en egen "step-by-step" designguide, der visualiserer denne proces, og præsenteret en Minimal Viable Product til virksomheden Museum Moss til vores 4. semester projekt. Processen har givet mig en dybere forståelse af, hvordan man tænker i React og oversætter det til en konkret løsning, der kan videreudvikles.
 
 ---
+
+## Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
+
+### Mål
+- **Viden:** Forstå integrationen af React med et headless WordPress CMS via REST API, når begge kører i en samlet Docker Compose-fil.
+- **Færdigheder:** Opsæt og kør både frontend og backend i en samlet Docker Compose-konfiguration. Implementér API-kommunikationen mellem de to applikationer.
+- **Kompetencer:** Byg en funktionel applikation, hvor React henter dynamisk indhold fra WordPress.
+
+### Læringsaktiviteter
+- **Docker Compose:** Opret en samlet `docker-compose.yml`-fil for at køre både React og WordPress samt en database med én kommando.
+- **Netværkskommunikation:** Gør det muligt for React-appen at kommunikere direkte med WordPress via containerens hostname, opsat med Docker Compose.
+- **Webudvikling med Postman:** Brug Postman til at navigere og forstå responsdata fra WordPress REST API-endpoints, hvilket giver mig indsigt i, hvordan data struktureres og kan anvendes i React-applikationen.
+
+### Projekter
+- **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integrér React med WordPress som headless CMS via REST API og brug den samlede Docker Compose-konfiguration til at containerisere hele udviklingsmiljøet.
+
+### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend):
+I denne læringscirkel har jeg arbejdet på at udvikle en samlet Docker Compose-fil for både frontend og backend. Jeg har også brugt Postman til at forstå og navigere i responsdata fra WordPress REST API, hvilket er afgørende for at implementere effektiv API-kommunikation i min React-app. Det har været virkelig lærerigt at arbejde med to applikationer, som er adskildt fra hinanden, men kommunikerer via API Endpoints, som jeg selv har sat op. Det bliver brugbar læring, når vi snart skal bygge en ny hjemmeside til Museum Moss.
+
