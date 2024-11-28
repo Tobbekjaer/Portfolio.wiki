@@ -83,3 +83,26 @@ Jeg glæder mig til at bruge denne viden i Museum Moss-projektet, hvor vi bygger
 I denne læringscirkel har jeg lært, hvordan et headless CMS kan skabe en fleksibel løsning, hvor backend og frontend er frakoblet. Selvom jeg ikke har integreret React endnu, har jeg forstået mulighederne og fordelene ved at bruge WordPress REST API til at kommunikere med frontend. Jeg vil fortsat arbejde videre med Docker-opsætningen for at sikre et stabilt udviklingsmiljø, og jeg ser frem til at arbejde videre med integrationen af dette i næste læringscirkel.
 
 ---
+
+## Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
+Denne læringscirkel gælder for både React og Docker.
+
+### Mål
+- **Viden:** Forstå integrationen af React med et headless WordPress CMS via REST API, når begge kører i en samlet Docker Compose-fil.
+- **Færdigheder:** Opsæt og kør både frontend og backend i en samlet Docker Compose-konfiguration. Implementér API-kommunikationen mellem de to applikationer.
+- **Kompetencer:** Byg en funktionel applikation, hvor React henter dynamisk indhold fra WordPress.
+
+### Læringsaktiviteter
+- **Docker Compose:** Opret en samlet `docker-compose.yml`-fil for at køre både React og WordPress samt en database med én kommando.
+- **Netværkskommunikation:** Gør det muligt for React-appen at kommunikere direkte med WordPress via containerens hostname, opsat med Docker Compose.
+- **Webudvikling med Postman:** Brug Postman til at navigere og forstå responsdata fra WordPress REST API-endpoints, hvilket giver mig indsigt i, hvordan data struktureres og kan anvendes i React-applikationen.
+
+### Projekter
+- **Museum Moss hjemmeside ([Museum Moss Test App](https://github.com/Tobbekjaer/Museum-Moss-Test)):** Integrér React med WordPress som headless CMS via REST API og brug den samlede Docker Compose-konfiguration til at containerisere hele udviklingsmiljøet.
+
+### Evaluering af Læringscirkel 5: Integration mellem React (frontend) og WordPress (backend):
+I denne læringscirkel har jeg arbejdet på at udvikle en samlet Docker Compose-fil for både frontend og backend. Jeg har også brugt Postman til at forstå og navigere i responsdata fra WordPress REST API, hvilket er afgørende for at implementere effektiv API-kommunikation i min React-app. Det har været virkelig lærerigt at arbejde med to applikationer, som er adskildt fra hinanden, men kommunikerer via API Endpoints, som jeg selv har sat op. Det bliver brugbar læring, når vi snart skal bygge en ny hjemmeside til Museum Moss.
+
+
+
+---
