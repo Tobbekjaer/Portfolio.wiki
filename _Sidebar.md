@@ -2,7 +2,7 @@
 
 * [Forside](https://github.com/Tobbekjaer/Portfolio/wiki)
 
-**Specialiseringsemner og langsigtede læringsmål**
+**Specialiseringsemner og læringsmål**
 
 * [Læringsplanens opbygning🧱](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#l%C3%A6ringsplanens-opbygning)
 * [Læringsmål for Webudvikling i React🧑‍💻](https://github.com/Tobbekjaer/Portfolio/wiki/Valgte-emner-og-langsigtede-l%C3%A6ringsm%C3%A5l#react)
