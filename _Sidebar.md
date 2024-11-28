@@ -27,11 +27,11 @@
 
 **Afsluttende Projekt i Microservices🛜**
 
-* [Separat Microservices Projekt (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/L%C3%A6ringscirkel-6-(Uge-45%E2%80%9048):-Microservices-Projekt#l%C3%A6ringscirkel-6-uge-45-48-microservices-projekt)
+* [Separat Microservices Projekt](https://github.com/Tobbekjaer/Portfolio/wiki/Separat-Microservices-Projekt-(Uge-45%E2%80%9048)#separat-microservices-projekt-uge-45-48)
 
 **Afsluttende Projekt i React🎨** 
 
-* [Museum Moss Website i React (Uge 45-48)](https://github.com/Tobbekjaer/Portfolio/wiki/Afsluttende-Projekt#afsluttende-projekt-uge-45-48)
+* [Museum Moss Website i React](https://github.com/Tobbekjaer/Portfolio/wiki/Museum-Moss-Website-i-React-(Uge-45%E2%80%9048)#museum-moss-website-i-react-uge-45-48)
 
 **Evaluering af læringsmål🧐**
 * [Evaluering af 4. semester](https://github.com/Tobbekjaer/Portfolio/wiki/Evaluering-af-l%C3%A6ringsm%C3%A5l#generel-evaluering-og-refleksion-af-4-semester)
