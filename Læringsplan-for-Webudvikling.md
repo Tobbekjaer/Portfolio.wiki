@@ -90,6 +90,7 @@ Denne læringscirkel har fokuseret på at designe en React-applikation fra bunde
 ---
 
 ## Læringscirkel 5 (Uge 42-44): Integration mellem React (frontend) og WordPress (backend)
+Denne læringscirkel gælder for både med React og Docker.
 
 ### Mål
 - **Viden:** Forstå integrationen af React med et headless WordPress CMS via REST API, når begge kører i en samlet Docker Compose-fil.
