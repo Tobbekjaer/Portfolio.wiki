@@ -1,4 +1,4 @@
-### Læringscirkel 6 (Uge 45-48): Microservices Projekt
+### Separat Microservices Projekt (Uge 45-48)
 
 **Mål**
 
