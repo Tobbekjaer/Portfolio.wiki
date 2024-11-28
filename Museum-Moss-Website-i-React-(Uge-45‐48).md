@@ -1,5 +1,5 @@
 ---
-## Afsluttende Projekt (Uge 45-48)
+## Museum Moss Website i React (Uge 45-48)
 
 ### Mål
 
